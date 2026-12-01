@@ -1,0 +1,14 @@
+{
+  "module":"LADO_C_EFFECTIVE_∆c",
+  "canonical_name":"🌱 Lado C (o gerado) → 19_KOBLLUX__Autor_Selos_Ano_Livro_Digital.md",
+  "canonical_role":"C = Fruto / Registro",
+  "source_master":"state/07 SELOS/espelho_input.txt",
+  "source_drive_id":"1bVWCE8gvAHyepoQb5UYz5X4ZaWZxyXJR",
+  "relation":"A↔B→C",
+  "mode":"append-only",
+  "localStorage_key":"KOBLLUX_LADO_C_DELTA_C",
+  "organs":["LIVRO_DIGITAL","SELOS","TIMELINE","CODEX_AZURE","WRITER","EXPORT","REGISTRO"],
+  "law":"VERDADE × INTEGRAR ÷ Δ = ∞",
+  "cycle":[3,6,9,7],
+  "arithmetic":1134
+}

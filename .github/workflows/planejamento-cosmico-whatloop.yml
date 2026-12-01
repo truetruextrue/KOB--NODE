@@ -1,0 +1,48 @@
+name: "KOBLLUX · PLANEJAMENTO COSMICO ∆abc · WHATLOOPLOG"
+
+on:
+  push:
+    paths:
+      - "PLANEJAMENTO_COSMICO_∆abc/**"
+      - "LADO_A_EFFECTIVE_∆a/**"
+      - "LADO_B_EFFECTIVE_∆b/**"
+      - "LADO_C_EFFECTIVE_∆c/**"
+      - "TRIADE_07_SELOS_CANONICA_∆abc/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kobllux-planejamento-cosmico
+  cancel-in-progress: false
+
+jobs:
+  whatloop-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: "0x03 · HÓRUS DETECTAR / verificar fontes"
+        run: python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase detectar
+
+      - name: "0x06 · RHEA INTEGRAR / verificar pontes"
+        run: python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase integrar
+
+      - name: "0x09 · Arquétipos EXPANDIR / segurança funcional"
+        run: python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase expandir
+
+      - name: "0x07 · AION SELAR / ledger"
+        run: python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase selar
+
+      - name: "Commit append-only WHATLOOPLOG"
+        run: |
+          git config user.name "KOBLLUX-WHATLOOP"
+          git config user.email "kobllux@infodose.com.br"
+          git add PLANEJAMENTO_COSMICO_∆abc/WHATLOOPLOG.jsonl PLANEJAMENTO_COSMICO_∆abc/HASHES.sha256
+          if ! git diff --staged --quiet; then
+            git commit -m "WHATLOOP append: AION sela ∆abc [skip ci]"
+            git push
+          fi

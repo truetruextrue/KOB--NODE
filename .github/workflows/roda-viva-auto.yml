@@ -1,0 +1,49 @@
+name: "KOBLLUX · RODA VIVA AUTO ∆3697"
+
+on:
+  push:
+    paths:
+      - "inbox/**"
+      - "RODA_VIVA_AUTO_∆3697/config.json"
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kobllux-roda-viva
+  cancel-in-progress: false
+
+jobs:
+  roda:
+    if: ${{ !contains(github.event.head_commit.message || '', '[RODA-VIVA]') }}
+    runs-on: ubuntu-latest
+    env:
+      KOB_MAX_INPUTS: "12"
+      KOB_MAX_CYCLES: "3"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: "RODA VIVA · 3→6→9→7"
+        run: python3 "RODA_VIVA_AUTO_∆3697/roda_viva_auto.py"
+
+      - name: "WHATLOOP · validar integração"
+        run: |
+          python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase detectar
+          python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase integrar
+          python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase expandir
+          python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase selar
+
+      - name: "Commit append-only"
+        run: |
+          git config user.name "KOBLLUX-RODA-VIVA"
+          git config user.email "kobllux@infodose.com.br"
+          git add RODA_VIVA_AUTO_∆3697 PLANEJAMENTO_COSMICO_∆abc/WHATLOOPLOG.jsonl PLANEJAMENTO_COSMICO_∆abc/HASHES.sha256
+          if ! git diff --staged --quiet; then
+            git commit -m "[RODA-VIVA] append ciclo automático ∆3697 [skip ci]"
+            git push
+          fi

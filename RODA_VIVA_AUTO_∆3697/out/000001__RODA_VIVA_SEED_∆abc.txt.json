@@ -1,0 +1,41 @@
+{
+  "cycle": 1,
+  "source": "inbox/RODA_VIVA_SEED_∆abc.txt",
+  "source_sha256": "82113c41a5056ce9626fbc7bd0e33297896607c94e7d122158306e1fe5c4ac76",
+  "analysis": {
+    "chars": 681,
+    "words": 111,
+    "lines": 30,
+    "contains_kobllux": true,
+    "contains_delta": true,
+    "archetype_hints": {
+      "ATLAS": 2,
+      "PULSE": 0,
+      "RHEA": 3,
+      "AION": 3,
+      "HORUS": 1
+    }
+  },
+  "law": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "relation": "A↔B→C→A'",
+  "guards": [
+    "ATLAS",
+    "NOVA",
+    "VITALIS",
+    "PULSE",
+    "ARTEMIS",
+    "SERENA",
+    "KAOS",
+    "GENUS",
+    "LUMINE",
+    "SOLUS",
+    "RHEA",
+    "AION"
+  ],
+  "transversal": [
+    "HORUS",
+    "KODUX",
+    "META_LUX"
+  ],
+  "output_sha256": "d436b4f28317ddad9f211a17a21d0aab40d74ca27ae45d7b28f2dfceb5a94991"
+}

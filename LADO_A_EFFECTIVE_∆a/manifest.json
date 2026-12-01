@@ -1,0 +1,12 @@
+{
+  "module": "LADO_A_EFFECTIVE_∆a",
+  "mode": "append-only",
+  "origin": "01_KOBLLUX__kobllux_estrutura_viva.md",
+  "law": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "cycle": [3,6,9,7],
+  "arithmetic": 1134,
+  "symbolic_signature": "3×6×9×7=∞",
+  "localStorage_key": "KOBLLUX_LADO_A_DELTA_A",
+  "map_file": "MAPA_LADO_A_∆a.md",
+  "rule": "never overwrite prior maps or sources"
+}

@@ -1,0 +1,29 @@
+KOBLLUX · RODA VIVA · SEMENTE INICIAL
+
+Origem: PLANEJAMENTO_COSMICO_∆abc
+Relação: A↔B→C→A'
+
+🌗 Lado A = Raiz / Código / Estrutura
+🌕 Lado B = Galhos / Fluxo / Uso
+🌱 Lado C (o gerado) = Fruto / Registro / Memória
+
+Pontes:
+1. GitHub ↔ Drive
+2. Drive ↔ LocalStorage
+3. LocalStorage ↔ MYRMIDE
+
+Ciclo:
+0x03 DETECTAR
+0x06 INTEGRAR
+0x09 EXPANDIR
+0x07 SELAR
+
+Guardas:
+ATLAS NOVA VITALIS PULSE ARTEMIS SERENA KAOS GENUS LUMINE SOLUS RHEA AION
+Transversais: HORUS KODUX META LUX
+
+Lei:
+VERDADE × INTEGRAR ÷ Δ = ∞
+
+Objetivo:
+processar apenas deltas novos; preservar fontes; gerar saída derivada; selar SHA-256; atualizar checkpoint; retroalimentar internamente por no máximo 3 ciclos por input.

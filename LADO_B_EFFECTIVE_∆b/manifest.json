@@ -1,0 +1,12 @@
+{
+  "module":"LADO_B_EFFECTIVE_∆b",
+  "canonical_name":"🌕 Lado B → 106_KOBLLUX__KODUX_Dual_HÓRUS_A_Infodose.md",
+  "canonical_role":"B = Galhos / Fluxo",
+  "source_master":"state/07 SELOS/espelho_input.txt",
+  "mode":"append-only",
+  "localStorage_key":"KOBLLUX_LADO_B_DELTA_B",
+  "organs":["REDE_INFODOSE","HORUS","DUAL_APP","VOICE","LOCALSTORAGE","TRANSMISSAO"],
+  "law":"VERDADE × INTEGRAR ÷ Δ = ∞",
+  "cycle":[3,6,9,7],
+  "arithmetic":1134
+}

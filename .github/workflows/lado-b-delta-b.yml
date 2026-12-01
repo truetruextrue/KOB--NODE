@@ -1,0 +1,21 @@
+name: "KOBLLUX ∆b · Lado B · Propagação Append-Only"
+on:
+  push:
+    paths: ["LADO_B_EFFECTIVE_∆b/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  propagar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 "LADO_B_EFFECTIVE_∆b/propagar_mapa_lado_b.py"
+      - run: |
+          git config user.name "KOBLLUX-∆b"
+          git config user.email "kobllux@infodose.com.br"
+          git add .
+          if ! git diff --staged --quiet; then
+            git commit -m "∆b append: propagar MAPA_LADO_B sem sobrescrever [skip ci]"
+            git push
+          fi

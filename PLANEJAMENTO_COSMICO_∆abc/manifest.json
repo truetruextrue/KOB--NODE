@@ -1,0 +1,67 @@
+{
+  "module": "PLANEJAMENTO_COSMICO_∆abc",
+  "version": "1.0",
+  "manifest_payload_sha256": "dd11a3eb4864dcf2114e65a99db834d1f8bb6fb5a6ffcafea8600343c5332d76",
+  "law": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "cycle": [3,6,9,7],
+  "arithmetic": 1134,
+  "relation": "A↔B→C→A'",
+  "layers": {
+    "A": {
+      "name": "🌗 Lado A",
+      "map": "LADO_A_EFFECTIVE_∆a/MAPA_LADO_A_∆a.md",
+      "git_blob": "ba5b15a99dac80526f9125e82c53aa19c3984a4d",
+      "localStorage": "KOBLLUX_LADO_A_DELTA_A",
+      "drive_append_id": "167BFXOU2Mg0h1YVfrn9IialHpy3HPpOFWenB1rCHoiU",
+      "drive_index_id": "1NXBv-GwKsOSnLSJHgbgjuKhzqfDtwW1QUMLLO35OdeQ"
+    },
+    "B": {
+      "name": "🌕 Lado B",
+      "map": "LADO_B_EFFECTIVE_∆b/MAPA_LADO_B_∆b.md",
+      "git_blob": "83d06012e46fae209254aaf09f4fe29aa4b151f5",
+      "localStorage": "KOBLLUX_LADO_B_DELTA_B",
+      "drive_append_id": "1IoMDrbx2jQLkNoZ06ODyq8EqGz6_bJ4_LXXLGLE_NQw",
+      "drive_index_id": "1qdCNJn6_uzi0gAuhMumSUI07bsEhLldr0RTPhPDF2Sc"
+    },
+    "C": {
+      "name": "🌱 Lado C (o gerado)",
+      "map": "LADO_C_EFFECTIVE_∆c/MAPA_LADO_C_∆c.md",
+      "git_blob": "492901ce96f5f6d32741cd53ef1011ab3530056b",
+      "localStorage": "KOBLLUX_LADO_C_DELTA_C",
+      "drive_source_id": "1bVWCE8gvAHyepoQb5UYz5X4ZaWZxyXJR",
+      "drive_append_id": "1LbkTXKXqWFJHmzQ3x5xRtT_EmSLYEJzZXyurVN5yHKI",
+      "drive_index_id": "1GNu4D3rdvlKwxcV7PxYFnSiGZusB9GYe_FuxyxHSz_8"
+    }
+  },
+  "canonical": {
+    "map": "TRIADE_07_SELOS_CANONICA_∆abc/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md",
+    "git_blob": "ceb353b99c46ada2b993bb54469c7b41f41b4339",
+    "source": "state/07 SELOS/espelho_input.txt",
+    "source_blob": "77e3bf29ee91664e96bf0ae5a32d9dd5ab4446b9"
+  },
+  "bridges": {
+    "PONTE_01": {"from":"GitHub","to":"Drive","mode":"provenance+mirror","status":"configured"},
+    "PONTE_02": {"from":"Drive","to":"LocalStorage","mode":"client-checkpoint","status":"configured"},
+    "PONTE_03": {"from":"LocalStorage","to":"MYRMIDE","mode":"checkpoint-reference+ledger","status":"runtime-client-required"}
+  },
+  "guards": {
+    "ATLAS":"estrutura e paths",
+    "NOVA":"detecção de delta novo",
+    "VITALIS":"executabilidade e integridade funcional",
+    "PULSE":"batimento e sequência do ciclo",
+    "ARTEMIS":"mapeamento de dependências",
+    "SERENA":"normalização e consistência",
+    "KAOS":"anomalias e divergências",
+    "GENUS":"consolidação de schema",
+    "LUMINE":"clareza e legibilidade",
+    "SOLUS":"QA e síntese",
+    "RHEA":"pontes e roteamento",
+    "AION":"timestamp, ciclo e ledger"
+  },
+  "transversal": {
+    "HORUS":"verificação de fontes/hashes",
+    "KODUX":"estruturação do contrato",
+    "META_LUX":"separação entre fato, símbolo e inferência"
+  },
+  "append_only": true
+}

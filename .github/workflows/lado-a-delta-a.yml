@@ -1,0 +1,27 @@
+name: "KOBLLUX ∆a · Lado A · Propagação Append-Only"
+
+on:
+  push:
+    paths:
+      - "LADO_A_EFFECTIVE_∆a/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  propagar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: "∆a · Propagar MAPA sem sobrescrever"
+        run: python3 "LADO_A_EFFECTIVE_∆a/propagar_mapa_lado_a.py"
+      - name: "∆a · Commit somente novos mapas"
+        run: |
+          git config user.name "KOBLLUX-∆a"
+          git config user.email "kobllux@infodose.com.br"
+          git add .
+          if ! git diff --staged --quiet; then
+            git commit -m "∆a append: propagar MAPA_LADO_A sem sobrescrever [skip ci]"
+            git push
+          fi

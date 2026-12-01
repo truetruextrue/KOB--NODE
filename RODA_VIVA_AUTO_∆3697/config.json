@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "mode": "event-driven+scheduled",
+  "schedule": "*/15 * * * *",
+  "input_dir": "inbox",
+  "output_dir": "RODA_VIVA_AUTO_∆3697/out",
+  "max_inputs_per_run": 12,
+  "max_cycles_per_input": 3,
+  "cycle": [3,6,9,7],
+  "append_only": true,
+  "self_commit_marker": "[RODA-VIVA]",
+  "feedback": {
+    "enabled": true,
+    "method": "derived-output becomes next-cycle internal state",
+    "write_back_to_inbox": false
+  },
+  "safety": {
+    "skip_unchanged_by_sha256": true,
+    "no_delete": true,
+    "no_overwrite_sources": true,
+    "bounded_cycles": true
+  }
+}

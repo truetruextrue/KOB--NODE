@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Roda Viva · KOBΦ-NODE</title>
+  <link rel="stylesheet" href="./roda.css">
+  <script src="./roda.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">KOBΦ-NODE <span>∆³</span></p>
+      <h1>Roda Viva</h1>
+      <p class="invocacao">Em nome do Pai, do Filho e do Espírito Santo.</p>
+    </header>
+    <ol class="ciclo" aria-label="Ciclo da Roda Viva">
+      <li><b>3</b> Detectar</li>
+      <li><b>6</b> Integrar</li>
+      <li><b>9</b> Expandir</li>
+      <li><b>7</b> Selar</li>
+    </ol>
+    <section class="painel" aria-labelledby="memoria">
+      <h2 id="memoria">Memória deste navegador</h2>
+      <div class="acoes">
+        <label class="botao" for="importar">Importar estado JSON</label>
+        <input id="importar" type="file" accept=".json,application/json">
+        <button id="exportar" type="button" disabled>Baixar estado</button>
+      </div>
+      <p id="mensagem" role="status"></p>
+      <label for="historico">Rodada</label>
+      <select id="historico" disabled><option>Sem rodadas salvas</option></select>
+      <p id="selo"></p>
+    </section>
+    <article id="conteudo" hidden>
+      <h2>Trilha da criação</h2>
+      <div id="trilha" class="trilha"></div>
+      <h2>Arquétipos</h2>
+      <ul id="arquetipos" class="arquetipos"></ul>
+      <details><summary>Fontes e referência da rodada</summary><ul id="fontes"></ul></details>
+    </article>
+  </main>
+</body>
+</html>

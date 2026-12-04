@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+  font: 100%/1.55 system-ui, sans-serif;
+  --fundo: #10191a;
+  --painel: #182628;
+  --texto: #ebf1ed;
+  --suave: #a8beb9;
+  --salvia: #bfe2b3;
+  --ouro: #e3c48f;
+  --borda: #354c4b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--texto);
+  background: radial-gradient(ellipse at 20% 0%, #223d35 0, var(--fundo) 34rem);
+}
+main { width: min(68rem, 100% - 2.5rem); margin: auto; padding: 4rem 0; }
+header { margin-bottom: 2.25rem; }
+h1, h2, h3 { line-height: 1.1; }
+h1 { font: 400 clamp(3.5rem, 10vw, 7.5rem)/.92 Georgia, serif; margin: .65rem 0 1rem; }
+h2 { font: 400 1.75rem Georgia, serif; margin: 0 0 1rem; }
+h3 { margin: 0 0 .6rem; font-size: 1rem; }
+p { margin: .5rem 0; }
+.brand { letter-spacing: .14em; font-size: .8rem; color: var(--salvia); }
+.brand span { color: var(--ouro); margin-left: .4rem; }
+.invocacao, #selo, #mensagem, .trilha p, .arquetipos span { color: var(--suave); }
+.ciclo, .arquetipos { padding: 0; list-style: none; display: grid; gap: .6rem; }
+.ciclo { grid-template-columns: repeat(4, 1fr); margin: 0 0 1.25rem; }
+.ciclo li, .trilha section, .arquetipos li { border: 1px solid var(--borda); border-radius: .65rem; padding: .85rem; }
+.ciclo li { background: #142123; }
+.ciclo b { color: var(--ouro); font-family: Georgia, serif; font-size: 1.45rem; margin-right: .35rem; }
+.painel { padding: 1.25rem; border: 1px solid var(--borda); border-radius: .85rem; background: var(--painel); }
+.acoes { display: flex; flex-wrap: wrap; gap: .65rem; }
+.botao, button, select { border-radius: .4rem; border: 1px solid var(--borda); padding: .6rem .85rem; font: inherit; }
+.botao { color: var(--fundo); background: var(--salvia); border-color: transparent; cursor: pointer; }
+button, select { color: var(--texto); background: var(--fundo); }
+button:enabled { cursor: pointer; }
+button:disabled { opacity: .55; }
+input[type=file] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.acoes:focus-within .botao, :focus-visible { outline: 2px solid var(--ouro); outline-offset: 3px; }
+#mensagem { min-height: 1.55em; margin: .8rem 0; }
+#historico { max-width: 100%; margin-left: .35rem; }
+#selo { overflow-wrap: anywhere; font-size: .85rem; }
+article h2, details { margin-top: 1.8rem; }
+.trilha, .arquetipos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .65rem; }
+.trilha section, .arquetipos li { background: #152225; }
+.arquetipos strong { display: block; color: var(--salvia); }
+a { color: var(--salvia); }
+summary { cursor: pointer; color: var(--ouro); }
+@media (max-width: 42rem) {
+  main { padding: 2.75rem 0; }
+  .trilha, .arquetipos, .ciclo { grid-template-columns: repeat(2, 1fr); }
+  .trilha section:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 24rem) {
+  .arquetipos { grid-template-columns: 1fr; }
+}

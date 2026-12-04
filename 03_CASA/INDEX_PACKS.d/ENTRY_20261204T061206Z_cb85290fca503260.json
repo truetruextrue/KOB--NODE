@@ -1,0 +1,10 @@
+{
+  "schema": "KOBLLUX_INDEX_ENTRY_V1",
+  "append_only": true,
+  "created_at": "20261204T061206Z",
+  "sha256_pack": "cb85290fca5032605803f4b21e94367905f755445e50a96e9388fb610cb5b767",
+  "manifest": "workflow/jsons/manifests/MANIFEST_20261204T061206Z_cb85290fca503260.json",
+  "selo": "03_CASA/09_SELAR/SELO_APPEND_20261204T061206Z_cb85290fca503260.json",
+  "parent_seal": "03_CASA/09_SELAR/SELO_1796362633.json",
+  "parent_sha256": "70663fdc003f8ad538d3e5cd7a52966398692882d51c774cfed925328ae3d079"
+}

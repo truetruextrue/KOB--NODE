@@ -1,0 +1,9 @@
+{
+  "status": "SEALED_APPEND_ONLY",
+  "pack_sha256": "cb85290fca5032605803f4b21e94367905f755445e50a96e9388fb610cb5b767",
+  "items": 41,
+  "manifest": "workflow/jsons/manifests/MANIFEST_20261204T061206Z_cb85290fca503260.json",
+  "selo": "03_CASA/09_SELAR/SELO_APPEND_20261204T061206Z_cb85290fca503260.json",
+  "index_entry": "03_CASA/INDEX_PACKS.d/ENTRY_20261204T061206Z_cb85290fca503260.json",
+  "parent_sha256": "70663fdc003f8ad538d3e5cd7a52966398692882d51c774cfed925328ae3d079"
+}

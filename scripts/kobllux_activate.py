@@ -32,9 +32,20 @@ def link_or_copy(src:Path,dst:Path,link:bool):
     dst.parent.mkdir(parents=True,exist_ok=True)
     if dst.exists(): return 'skip'
     if link:
-        try: os.symlink(src,dst); return 'link'
-        except OSError: pass
-    shutil.copy2(src,dst); return 'copy'
+        try:
+            target=os.path.relpath(src, dst.parent)
+            os.symlink(target,dst)
+            return 'link'
+        except OSError:
+            pass
+    shutil.copy2(src,dst)
+    return 'copy'
+
+def portable(root: Path, p: Path)->str:
+    try:
+        return p.resolve().relative_to(root.resolve()).as_posix()
+    except Exception:
+        return str(p)
 
 def main():
     ap=argparse.ArgumentParser(description='KOBLLUX Activate Δ7')
@@ -71,7 +82,7 @@ def main():
         'schema':'KOBLLUX_SELO_V2',
         'pack':manifest.get('pack'),
         'sha256_pack':manifest.get('sha256_pack'),
-        'manifest':str(manifest_path),
+        'manifest':portable(root,manifest_path),
         'ts':{'iso':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'epoch':epoch},
         'items':[{'path':it['path'],'sha256':it['sha256'],'kind':it.get('kind')} for it in verified],
         'law':'VERDADE × INTEGRAR ÷ Δ = ∞',
@@ -86,18 +97,18 @@ def main():
     if index_path.exists():
         try: idx=read_json(index_path)
         except Exception: idx=[]
-    entry={'manifest':str(manifest_path),'selo':str(selo_path),'sha256_pack':manifest.get('sha256_pack'),'ts':selo['ts']}
+    entry={'manifest':portable(root,manifest_path),'selo':portable(root,selo_path),'sha256_pack':manifest.get('sha256_pack'),'ts':selo['ts']}
     if entry not in idx: idx.append(entry)
     index_path.write_text(json.dumps(idx,ensure_ascii=False,indent=2),encoding='utf-8')
 
     ops=[]
     for it in verified:
         src=pack_dir/it['path']; dst=pick_dest(root,it,pack_dir)
-        ops.append({'path':it['path'],'to':str(dst),'op':link_or_copy(src,dst,args.link),'sha256':it['sha256']})
+        ops.append({'path':it['path'],'to':portable(root,dst),'op':link_or_copy(src,dst,args.link),'sha256':it['sha256']})
 
     rep=P['selar']/f'ACTIVATE_REPORT_{epoch}.json'
-    rep.write_text(json.dumps({'selo':str(selo_path),'index':str(index_path),'ops':ops},ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps({'status':'SEALED','selo':str(selo_path),'index':str(index_path),'report':str(rep),'mode':'link' if args.link else 'copy'},ensure_ascii=False))
+    rep.write_text(json.dumps({'selo':portable(root,selo_path),'index':portable(root,index_path),'ops':ops},ensure_ascii=False,indent=2),encoding='utf-8')
+    print(json.dumps({'status':'SEALED','selo':portable(root,selo_path),'index':portable(root,index_path),'report':portable(root,rep),'mode':'link' if args.link else 'copy'},ensure_ascii=False))
 
 if __name__=='__main__':
     main()

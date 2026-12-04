@@ -1,0 +1,235 @@
+{
+  "schema": "KOBLLUX_MYMIND_ARCHETYPES_V1",
+  "center": {
+    "name": "JESUS",
+    "role": "CENTRO_VERBO",
+    "note": "referencial do Códice; não tratado como agente operacional"
+  },
+  "relation_model": "source → received_from → observed → added → forward_to → checkpoint",
+  "cycle": [
+    "0x03 DETECTAR",
+    "0x06 INTEGRAR",
+    "0x09 EXPANDIR",
+    "0x07 SELAR"
+  ],
+  "archetypes": [
+    {
+      "name": "NOVA",
+      "id": "KBLX-ARCH/NOVA/c0b0",
+      "seeds": [
+        "explosion",
+        "birth",
+        "spark",
+        "toroid"
+      ],
+      "gloss": "ignição e nascimento do ciclo",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#NOVA",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "ATLAS",
+      "id": "KBLX-ARCH/ATLAS/1459",
+      "seeds": [
+        "structure",
+        "atlas",
+        "grid",
+        "atlasian"
+      ],
+      "gloss": "estrutura, grade e ordem do mundo",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#ATLAS",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "VITALIS",
+      "id": "KBLX-ARCH/VITALIS/8170",
+      "seeds": [
+        "life",
+        "organics",
+        "pulse"
+      ],
+      "gloss": "organismo vivo e pulsante",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#VITALIS",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "PULSE",
+      "id": "KBLX-ARCH/PULSE/d502",
+      "seeds": [
+        "rhythm",
+        "beat",
+        "frequency"
+      ],
+      "gloss": "ritmo, batida e frequência",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#PULSE",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "ARTEMIS",
+      "id": "KBLX-ARCH/ARTEMIS/d8b7",
+      "seeds": [
+        "hunt",
+        "moon",
+        "precision"
+      ],
+      "gloss": "caça, mira e precisão lunar",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#ARTEMIS",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "SERENA",
+      "id": "KBLX-ARCH/SERENA/7d40",
+      "seeds": [
+        "calm",
+        "water",
+        "serene"
+      ],
+      "gloss": "calma d'água e serenidade",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#SERENA",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "KAOS",
+      "id": "KBLX-ARCH/KAOS/dc7b",
+      "seeds": [
+        "chaos",
+        "fractal",
+        "noise"
+      ],
+      "gloss": "ruído, fractalidade e desordem fértil",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#KAOS",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "GENUS",
+      "id": "KBLX-ARCH/GENUS/54fc",
+      "seeds": [
+        "seed",
+        "gene",
+        "origin"
+      ],
+      "gloss": "semente, gene e origem",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#GENUS",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "LUMINE",
+      "id": "KBLX-ARCH/LUMINE/d78d",
+      "seeds": [
+        "light",
+        "lumen",
+        "glow"
+      ],
+      "gloss": "luz, lumen e brilho",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#LUMINE",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "RHEA",
+      "id": "KBLX-ARCH/RHEA/7605",
+      "seeds": [
+        "flow",
+        "river",
+        "mother"
+      ],
+      "gloss": "fluxo-rio e matriz geradora",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#RHEA",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "SOLUS",
+      "id": "KBLX-ARCH/SOLUS/51a2",
+      "seeds": [
+        "alone",
+        "focus",
+        "singularity"
+      ],
+      "gloss": "foco singular e solidão produtiva",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#SOLUS",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    },
+    {
+      "name": "AION",
+      "id": "KBLX-ARCH/AION/df84",
+      "seeds": [
+        "eternal",
+        "cycle",
+        "time"
+      ],
+      "gloss": "tempo cíclico e eternidade",
+      "tags": [
+        "#KOBLLUX",
+        "#ARCHETYPE",
+        "#AION",
+        "#UNO",
+        "#DUO",
+        "#TRINITY"
+      ]
+    }
+  ]
+}

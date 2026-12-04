@@ -1,6 +1,11 @@
 name: "KOBLLUX · ACTIVATE Δ7 · MyMind"
 
 on:
+  push:
+    branches: ["kobllux-refract-mymind"]
+    paths:
+      - ".github/workflows/kobllux-activate-mymind.yml"
+      - "scripts/kobllux_activate.py"
   workflow_dispatch:
 
 permissions:

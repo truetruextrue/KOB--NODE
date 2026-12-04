@@ -1,0 +1,102 @@
+name: "KOBLLUX · ACTIVATE Δ7 · MyMind"
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  activate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout integration branch
+        uses: actions/checkout@v4
+        with:
+          ref: kobllux-refract-mymind
+          fetch-depth: 0
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pillow opcional
+        run: python -m pip install pillow
+
+      - name: "0x03 · DETECTAR · refract"
+        run: |
+          python scripts/kobllux_refract.py \
+            --root . \
+            --pack workflow/jsons \
+            --out refract_report.json
+
+      - name: "0x06 · INTEGRAR · gerar manifest dos hashes auditados"
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          r=json.load(open("refract_report.json",encoding="utf-8"))
+          items=[{"path":p["path"],"sha256":p["sha256"],"kind":p["kind"]} for p in r["proposals"]]
+          canon="\n".join(f'{x["path"]}\t{x["sha256"]}\t{x["kind"]}' for x in sorted(items,key=lambda x:x["path"]))
+          pack_hash=hashlib.sha256(canon.encode("utf-8")).hexdigest()
+          m={
+            "schema":"KOBLLUX_MANIFEST_V2",
+            "pack":"workflow/jsons",
+            "sha256_pack":pack_hash,
+            "items":items,
+            "audit":{
+              "duplicates":len(r["duplicates"]),
+              "name_problem":[x["path"] for x in r["proposals"] if x.get("name_problem")],
+              "large":[x["path"] for x in r["proposals"] if x.get("large")],
+              "image_ar_bad":[x["path"] for x in r["proposals"] if x.get("ar_ok") is False]
+            }
+          }
+          Path("workflow/jsons/manifest.json").write_text(json.dumps(m,ensure_ascii=False,indent=2),encoding="utf-8")
+          print("pack_sha256:",pack_hash)
+          print("items:",len(items))
+          PY
+
+      - name: "0x09 · EXPANDIR · ativar links da interface"
+        run: |
+          python scripts/kobllux_activate.py \
+            --root . \
+            --manifest workflow/jsons/manifest.json \
+            --pack-dir workflow/jsons \
+            --link
+
+      - name: "0x07 · SELAR · validar saídas"
+        run: |
+          python - <<'PY'
+          import json, glob, os
+          manifest=json.load(open("workflow/jsons/manifest.json",encoding="utf-8"))
+          seals=sorted(glob.glob("03_CASA/09_SELAR/SELO_*.json"))
+          reports=sorted(glob.glob("03_CASA/09_SELAR/ACTIVATE_REPORT_*.json"))
+          assert seals and reports
+          selo=json.load(open(seals[-1],encoding="utf-8"))
+          assert selo["sha256_pack"] == manifest["sha256_pack"]
+          assert len(selo["items"]) == len(manifest["items"])
+          print("seal:",seals[-1])
+          print("report:",reports[-1])
+          print("sha256_pack:",selo["sha256_pack"])
+          print("items:",len(selo["items"]))
+          print("ui_links:",sum(1 for _ in __import__("pathlib").Path("APP/_ui").iterdir()) if os.path.isdir("APP/_ui") else 0)
+          PY
+
+      - name: "AION · persistir checkpoint na branch"
+        run: |
+          git config user.name "KOBLLUX AION"
+          git config user.email "actions@users.noreply.github.com"
+          git add workflow/jsons/manifest.json 03_CASA APP refract_report.json
+          git commit -m "[Δ7] sela e ativa MyMind workflow/jsons" || exit 0
+          git push origin HEAD:kobllux-refract-mymind
+
+      - name: "Δ7 · publicar artefatos"
+        uses: actions/upload-artifact@v4
+        with:
+          name: kobllux-activate-delta7
+          path: |
+            refract_report.json
+            workflow/jsons/manifest.json
+            03_CASA/
+          if-no-files-found: error

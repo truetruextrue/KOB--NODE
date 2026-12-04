@@ -6,6 +6,12 @@ on:
       - "inbox/**"
       - "RODA_VIVA_AUTO_∆3697/config.json"
   workflow_dispatch:
+    inputs:
+      metalux_request:
+        description: "JSON exportado pela ponte Metalux. Vazio executa a Roda Viva."
+        required: false
+        type: string
+        default: ""
   schedule:
     - cron: "*/15 * * * *"
 
@@ -18,7 +24,7 @@ concurrency:
 
 jobs:
   roda:
-    if: ${{ !contains(github.event.head_commit.message || '', '[RODA-VIVA]') }}
+    if: ${{ !inputs.metalux_request && !contains(github.event.head_commit.message || '', '[RODA-VIVA]') }}
     runs-on: ubuntu-latest
     env:
       KOB_MAX_INPUTS: "12"
@@ -47,3 +53,22 @@ jobs:
             git commit -m "[RODA-VIVA] append ciclo automático ∆3697 [skip ci]"
             git push
           fi
+
+  metalux:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.metalux_request != '' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - name: "Metalux · conferir pedido e selar retorno"
+        env:
+          METALUX_REQUEST: ${{ inputs.metalux_request }}
+        run: node "RODA_VIVA_AUTO_∆3697/localstorage/metalux-actions.mjs"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: metalux-receipt
+          path: metalux-receipt.json
+          if-no-files-found: error

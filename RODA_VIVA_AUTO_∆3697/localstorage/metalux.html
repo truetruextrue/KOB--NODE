@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Metalux · Roda Viva</title>
+  <link rel="stylesheet" href="./roda.css">
+  <script type="module" src="./metalux-browser.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">KOBΦ-NODE <span>∆³</span></p>
+      <h1>Metalux</h1>
+      <p class="invocacao">MIXAT∆GØRA · Ida e volta da Roda Viva</p>
+      <p><a href="./index.html">Memória da Roda Viva</a></p>
+    </header>
+    <ol class="ciclo" aria-label="Ciclo da Roda Viva">
+      <li class="rv-card" data-opcode="0x03" data-fase="DETECTAR"><b>3</b> Detectar</li>
+      <li class="rv-card" data-opcode="0x06" data-fase="INTEGRAR"><b>6</b> Integrar</li>
+      <li class="rv-card" data-opcode="0x09" data-fase="EXPANDIR"><b>9</b> Expandir</li>
+      <li class="rv-card" data-opcode="0x07" data-fase="SELAR"><b>7</b> Selar</li>
+    </ol>
+    <section class="painel" id="metalux-window" data-window="metalux" aria-labelledby="caso-titulo">
+      <h2 id="caso-titulo">Caso Metalux</h2>
+      <p>Exporte o pedido para o despacho autenticado no GitHub. Importe aqui o recibo que o workflow devolver.</p>
+      <p><label for="id-caso">Case ID</label> <output id="id-caso"></output></p>
+      <p><label for="id-janela">Window ID</label> <select id="id-janela"></select></p>
+      <p><label for="modo">Modo do Mixer</label> <select id="modo"></select></p>
+      <div class="acoes">
+        <button id="pedido" type="button">Exportar pedido</button>
+        <label class="botao" for="recibo">Importar recibo</label>
+        <input id="recibo" type="file" accept=".json,application/json">
+      </div>
+      <p id="mensagem" role="status"></p>
+      <p id="selo"></p>
+      <p><a id="execucao" hidden>Execução no GitHub</a></p>
+      <details id="fragmento" hidden>
+        <summary>Fragmento para o Mixer</summary>
+        <textarea id="texto" rows="6" cols="32" readonly aria-label="Fragmento para o Mixer"></textarea>
+        <p><button id="copiar" type="button">Copiar fragmento</button></p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

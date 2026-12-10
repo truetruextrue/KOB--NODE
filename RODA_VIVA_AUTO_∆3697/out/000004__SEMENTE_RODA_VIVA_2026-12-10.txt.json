@@ -1,0 +1,41 @@
+{
+  "cycle": 4,
+  "source": "inbox/SEMENTE_RODA_VIVA_2026-12-10.txt",
+  "source_sha256": "25095ab51ab34fe5a14ced0170805ccbbc46ef1e8ba64363841dcc4ffdf97573",
+  "analysis": {
+    "chars": 238,
+    "words": 39,
+    "lines": 5,
+    "contains_kobllux": false,
+    "contains_delta": true,
+    "archetype_hints": {
+      "ATLAS": 0,
+      "PULSE": 0,
+      "RHEA": 0,
+      "AION": 1,
+      "HORUS": 0
+    }
+  },
+  "law": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "relation": "A↔B→C→A'",
+  "guards": [
+    "ATLAS",
+    "NOVA",
+    "VITALIS",
+    "PULSE",
+    "ARTEMIS",
+    "SERENA",
+    "KAOS",
+    "GENUS",
+    "LUMINE",
+    "SOLUS",
+    "RHEA",
+    "AION"
+  ],
+  "transversal": [
+    "HORUS",
+    "KODUX",
+    "META_LUX"
+  ],
+  "output_sha256": "e4d3c9cff234f6f71f06d1ea7a7596ae9a463cfca4fe15020db644d5fdc71638"
+}

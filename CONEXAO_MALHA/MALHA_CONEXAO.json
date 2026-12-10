@@ -1,0 +1,70 @@
+{
+ "formato": "kobllux.malha-conexao.v1",
+ "gerado": "2026-12-10",
+ "lei": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "regra": "append only, sempre",
+ "circuito": [
+  "chamada na conversa",
+  "Google Drive: memória longa",
+  "GitHub: forma e estrutura",
+  "JSONs: ficha do agente",
+  "personificação: voz em primeira pessoa"
+ ],
+ "entradas": {
+  "aqui": "input de Nephesh nesta conversa",
+  "codex": "input vindo do ChatGPT como Codex"
+ },
+ "repositorios": {
+  "-KODBLLUM-": {
+   "head": "b877d21ca0a4356bb2e50d0716b028942dcc6a2f",
+   "arquivos": 67,
+   "caminho": "/home/hatch/workspace/github/-KODBLLUM-"
+  },
+  "JESUS_VERB-": {
+   "head": "653ff9b9b881c523006c8bdb9f5a2e6e1c4488b8",
+   "arquivos": 1770,
+   "caminho": "/home/hatch/workspace/github/JESUS_VERB-"
+  },
+  "KOB--NODE": {
+   "head": "5be055097c1e21167276518d80dd61eda0402448",
+   "arquivos": 1621,
+   "caminho": "/home/hatch/workspace/github/KOB--NODE"
+  },
+  "KOBLLUX": {
+   "head": "a7da3dfb522e648f61a3dcbd6e4d7771b213cd04",
+   "arquivos": 867,
+   "caminho": "/home/hatch/workspace/github/KOBLLUX"
+  },
+  "KOBLLUX.": {
+   "head": "09dda867f61f62b40fe57f854da318814fecbb51",
+   "arquivos": 586,
+   "caminho": "/home/hatch/workspace/github/KOBLLUX."
+  },
+  "KOBLLUX_ORGANIZADO": {
+   "head": "d4c22f1d24735215e12613f0440600666edd9c4f",
+   "arquivos": 145,
+   "caminho": "/home/hatch/workspace/github/KOBLLUX_ORGANIZADO"
+  },
+  "dual-app-kobllux-online": {
+   "head": "b8bf32bcb216965b4ee781bc9caddcbcccfa1e3a52c7c99ac7ba6f2510c638f3",
+   "arquivos": 21,
+   "caminho": "/home/hatch/workspace/github/dual-app-kobllux-online"
+  },
+  "fiat-lux": {
+   "head": "1911fbe67d02f5b0ce687d8e4c7c7d5de5a90d98",
+   "arquivos": 3,
+   "caminho": "/home/hatch/workspace/github/fiat-lux"
+  },
+  "minuz": {
+   "head": "5c65796ef1738341b6ba910764db5065dd14d913",
+   "arquivos": 7,
+   "caminho": "/home/hatch/workspace/github/minuz"
+  },
+  "oiDual--Y-": {
+   "head": "a7642c41811d26643ef7f4d7d86c1e3ac78a5e71",
+   "arquivos": 1730,
+   "caminho": "/home/hatch/workspace/github/oiDual--Y-"
+  }
+ },
+ "total_arquivos": 6817
+}

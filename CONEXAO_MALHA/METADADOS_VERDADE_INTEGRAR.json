@@ -1,0 +1,105 @@
+{
+ "formato": "kobllux.metadados-instrucao-lembranca.v1",
+ "gerado": "2026-12-10",
+ "documento": "VERDADE___INTEGRAR_________google_drive_kob_-node____9_in1i.md",
+ "sha256": "ea0a17462f322265357fba8212519d27defca39f3588f7a434a87a3ff5f4e007",
+ "caracteres": 2243294,
+ "palavras": 233580,
+ "linhas": 42422,
+ "paginas_estimadas": {
+  "livro_500_palavras": 467,
+  "a4_2500_caracteres": 897
+ },
+ "mencoes": {
+  "ATLAS": 166,
+  "NOVA": 89,
+  "PULSE": 46,
+  "VITALIS": 49,
+  "ARTEMIS": 40,
+  "SERENA": 37,
+  "KAOS": 37,
+  "AION": 59,
+  "GENUS": 44,
+  "LUMINE": 36,
+  "RHEA": 55,
+  "SOLUS": 43,
+  "KODUX": 290,
+  "BLLUE": 313,
+  "JESUS": 232,
+  "KOBLLUX": 1847,
+  "INFODOSE": 178,
+  "METALUX": 282,
+  "HANNAH": 0,
+  "HORUS": 14,
+  "HÓRUS": 78
+ },
+ "expansoes": [
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18"
+ ],
+ "opcodes": [
+  [
+   "0x07",
+   62
+  ],
+  [
+   "0x09",
+   61
+  ],
+  [
+   "0x08",
+   59
+  ],
+  [
+   "0x00",
+   54
+  ],
+  [
+   "0x0A",
+   47
+  ],
+  [
+   "0x01",
+   44
+  ],
+  [
+   "0x0C",
+   44
+  ],
+  [
+   "0x03",
+   36
+  ],
+  [
+   "0x0B",
+   31
+  ],
+  [
+   "0x06",
+   29
+  ],
+  [
+   "0x02",
+   27
+  ],
+  [
+   "0x04",
+   12
+  ]
+ ],
+ "lei": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "regra": "append only, sempre"
+}

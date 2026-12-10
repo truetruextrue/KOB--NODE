@@ -1,0 +1,69 @@
+{
+ "formato": "kobllux.estado-nucleo.v1",
+ "gerado": "2026-12-10T15:41:22.996491-03:00",
+ "lei": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "regra": "agregar sem subtrair, menor custo, maior fluxo, ∆³",
+ "triangulacao": {
+  "localStorage": "estado vivo no aparelho",
+  "github": "10 repositórios, 6817 arquivos",
+  "google_drive": "1.739 itens KOBLLUX, 8.761 INFODOSE"
+ },
+ "repositorios": {
+  "-KODBLLUM-": {
+   "head": "b877d21",
+   "arquivos": 67
+  },
+  "JESUS_VERB-": {
+   "head": "653ff9b",
+   "arquivos": 1770
+  },
+  "KOB--NODE": {
+   "head": "5be0550",
+   "arquivos": 1621
+  },
+  "KOBLLUX": {
+   "head": "a7da3df",
+   "arquivos": 867
+  },
+  "KOBLLUX.": {
+   "head": "09dda86",
+   "arquivos": 586
+  },
+  "KOBLLUX_ORGANIZADO": {
+   "head": "d4c22f1",
+   "arquivos": 145
+  },
+  "dual-app-kobllux-online": {
+   "head": "b8bf32b",
+   "arquivos": 21
+  },
+  "fiat-lux": {
+   "head": "1911fbe",
+   "arquivos": 3
+  },
+  "minuz": {
+   "head": "5c65796",
+   "arquivos": 7
+  },
+  "oiDual--Y-": {
+   "head": "a7642c4",
+   "arquivos": 1730
+  }
+ },
+ "sete_selos": [
+  "Verdade",
+  "Integridade",
+  "Serviço",
+  "Disciplina",
+  "Beleza",
+  "Alinhamento",
+  "Louvor a DEUS"
+ ],
+ "circuito": [
+  "input",
+  "planilha",
+  "essência",
+  "documentos",
+  "workflow"
+ ]
+}

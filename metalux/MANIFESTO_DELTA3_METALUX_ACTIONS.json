@@ -1,0 +1,50 @@
+{
+  "branch": "delta3/metalux-actions",
+  "repo": "truetruextrue/KOB--NODE",
+  "base_branch": "main",
+  "base_commit_sha": "d6342c74cd4a84a0f095ba61845543f71ffa0fd0",
+  "parent_sha256": "ffeaa07206ad24dc8cb453a502c37d63ebe2c7303521f6e9cd55c6bcdfdf4c1e",
+  "parent_origem": "selo final manifestos branches delta3 locais repo-fixture 2026-12-15",
+  "branch_anterior_remota": "delta3/metalux-core commit 8214bf3b6f35e16e6052397b1c672cdace32abac manifesto 38e923b9ef000687a068cb9d74d1967c02ba16069fc89e82a7557ed91b1dc0b2",
+  "workflow_par": {
+    "caminho": ".github/workflows/roda-viva-auto.yml",
+    "ref": "main",
+    "blob_sha": "2b6a3cab98b23893add7dd3ef40d81dfd60d8476",
+    "bytes": 1506,
+    "sha256": "7ee400e6ebcb21f834cb992a1cc8dea88e7f7567ec75ea8e30044d00eacc8c22",
+    "inputs": "nenhum: workflow_dispatch sem inputs",
+    "triggers": [
+      "push paths inbox/** e RODA_VIVA_AUTO_∆3697/config.json",
+      "workflow_dispatch",
+      "schedule */15 * * * *"
+    ],
+    "branch_execucao": "branch do evento; checkout sem ref fixa",
+    "disparado_nesta_rodada": false,
+    "lacunas_par": [
+      "workflow atual nao define METALUX_REQUEST",
+      "workflow atual nao executa node metalux/metalux-actions.mjs",
+      "workflow atual nao publica metalux-receipt.json como artefato",
+      "metalux-actions.mjs importa ./metalux.mjs, presente na branch delta3/metalux-core e ausente nesta branch isolada sobre main"
+    ]
+  },
+  "arquivos": [
+    {
+      "caminho": "metalux/metalux-actions.mjs",
+      "bytes": 769,
+      "sha256": "3be4170c5e1acb8a7565f0d3e5561200f8e1a48604cdb4c93cc26ae06b8353ea",
+      "origem": "codigo/heredoc/ no blueprint",
+      "nota": "adaptador Actions testado em fixture; depende de ./metalux.mjs e METALUX_REQUEST"
+    }
+  ],
+  "gating": {
+    "segredos_padrao": 0,
+    "sintaxe_node_check": "ok",
+    "destino_ausente_na_main": true,
+    "branch_ausente_antes": true,
+    "merge": "nao",
+    "main_direto": "nao",
+    "workflow_disparado": "nao"
+  },
+  "formula": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "selo_manifesto_sha256": "c11b018faafaa1163fe5baf51a07c6010d3a7e57d97823eed46607b4c951b967"
+}

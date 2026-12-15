@@ -1,0 +1,26 @@
+{
+  "schema": "kobllux.delta3.branch-manifesto.v1",
+  "branch": "delta3/testes-oraculo",
+  "base_main": "d6342c74cd4a84a0f095ba61845543f71ffa0fd0",
+  "parent_sha256": "ffeaa07206ad24dc8cb453a502c37d63ebe2c7303521f6e9cd55c6bcdfdf4c1e",
+  "formula": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "fractal": "3×6×9×7=1134",
+  "arquivos": [
+    {
+      "path": "rodar_delta_fetch.py",
+      "bytes": 3271,
+      "sha256": "07c48ed47ecbd549f5a54a421a340306016d0bd19e39f392e43b58f97627c1e7"
+    }
+  ],
+  "irmao_na_main": {
+    "path": "cerebro_oraculo_v1.py",
+    "blob_git": "fa0711842f8e0de0a8cecc49f0ea9c31b9c42305",
+    "conferido_remoto": true
+  },
+  "destino": "raiz, ao lado do cerebro_oraculo_v1.py, hash preservado (caminho A)",
+  "fetch": "leitura local, zero rede",
+  "segredos_padrao": 0,
+  "merge": false,
+  "main_intacta": true,
+  "selo_sha256": "5ffabcc54f0d52fab441753b12ae086cebba104e35d802c361f8b5d68d5e4c42"
+}

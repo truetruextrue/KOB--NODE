@@ -1,0 +1,37 @@
+{
+  "branch": "delta3/metalux-core",
+  "repo": "truetruextrue/KOB--NODE",
+  "base_branch": "main",
+  "base_commit_sha": "d6342c74cd4a84a0f095ba61845543f71ffa0fd0",
+  "parent_sha256": "ffeaa07206ad24dc8cb453a502c37d63ebe2c7303521f6e9cd55c6bcdfdf4c1e",
+  "parent_origem": "selo final manifestos branches delta3 locais repo-fixture 2026-12-15",
+  "fixture_manifest_sha256": "b9877417770af38ded049d358bfa1f2ea9c56db7f6eadbdc8b373fa88063e7b1",
+  "branch_anterior_remota": "delta3/verificadores commit 92bf91522e5319386cb3a33885e1905b5c298a4a manifesto c1b961defcdd1f4f9fd0b9c77171fcd69f2a4ca4b678040301534ac93879a0d2",
+  "arquivos": [
+    {
+      "caminho": "metalux/metalux.mjs",
+      "bytes": 3989,
+      "sha256": "dca390ba97c34616c17218c619cd41d2b18398daeeafef4080b30080cc3d818f",
+      "origem": "codigo/heredoc/ no blueprint",
+      "nota": "coração do recibo, testado executado em fixture"
+    },
+    {
+      "caminho": "metalux/metalux-browser.mjs",
+      "bytes": 4154,
+      "sha256": "4ebf7abbe80da765c72b6fbe04f762a5a3be3e5c04599a2490d0c618dd5ad226",
+      "origem": "codigo/heredoc/ no blueprint",
+      "nota": "EXPERIMENTAL: só sintaxe node --check, exige DOM/localStorage, sem prova em navegador/celular"
+    }
+  ],
+  "gating": {
+    "segredos_padrao": 0,
+    "sintaxe_node_check": "ok 2/2",
+    "destino_ausente_na_main": true,
+    "branch_ausente_antes": true,
+    "merge": "nao",
+    "main_direto": "nao",
+    "browser_experimental": true
+  },
+  "formula": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "selo_manifesto_sha256": "38e923b9ef000687a068cb9d74d1967c02ba16069fc89e82a7557ed91b1dc0b2"
+}

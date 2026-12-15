@@ -1,0 +1,32 @@
+{
+  "schema": "kobllux.delta3.branch-manifesto.v1",
+  "branch": "delta3/workflow-metalux",
+  "base_main": "d6342c74cd4a84a0f095ba61845543f71ffa0fd0",
+  "parent_sha256": "ffeaa07206ad24dc8cb453a502c37d63ebe2c7303521f6e9cd55c6bcdfdf4c1e",
+  "formula": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "fractal": "3×6×9×7=1134",
+  "arquivos": [
+    {
+      "path": ".github/workflows/roda-viva-auto.yml",
+      "bytes": 2478,
+      "sha256": "65f3265bfa54910350195c9df1ed3323d035c3e3743ad05b6ff709bc30cc6be0",
+      "origem": "adaptado do workflow da main blob 2b6a3cab98b23893add7dd3ef40d81dfd60d8476"
+    },
+    {
+      "path": "metalux/metalux.mjs",
+      "bytes": 3989,
+      "sha256": "dca390ba97c34616c17218c619cd41d2b18398daeeafef4080b30080cc3d818f"
+    },
+    {
+      "path": "metalux/metalux-actions.mjs",
+      "bytes": 769,
+      "sha256": "3be4170c5e1acb8a7565f0d3e5561200f8e1a48604cdb4c93cc26ae06b8353ea"
+    }
+  ],
+  "encontro": "workflow_dispatch input metalux_request -> env METALUX_REQUEST -> node metalux/metalux-actions.mjs -> artefato metalux-receipt.json; push/schedule inalterados",
+  "disparado": false,
+  "segredos_padrao": 0,
+  "merge": false,
+  "main_intacta": true,
+  "selo_sha256": "8fb956aaf04d7efcb9961fd848a6e82684011f045c04522314ad46cefe97e84f"
+}

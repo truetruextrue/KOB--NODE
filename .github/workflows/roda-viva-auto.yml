@@ -6,6 +6,12 @@ on:
       - "inbox/**"
       - "RODA_VIVA_AUTO_∆3697/config.json"
   workflow_dispatch:
+    inputs:
+      metalux_request:
+        description: "Pedido Metalux JSON (schema kobllux.metalux.request.v1); vazio = só Roda Viva"
+        required: false
+        type: string
+        default: ""
   schedule:
     - cron: "*/15 * * * *"
 
@@ -37,6 +43,26 @@ jobs:
           python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase integrar
           python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase expandir
           python3 PLANEJAMENTO_COSMICO_∆abc/whatloop_guard.py --phase selar
+
+      - name: "METALUX · preparar Node"
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.metalux_request != '' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: "METALUX · selar recibo do pedido"
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.metalux_request != '' }}
+        env:
+          METALUX_REQUEST: ${{ inputs.metalux_request }}
+        run: node metalux/metalux-actions.mjs
+
+      - name: "METALUX · artefato do recibo"
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.metalux_request != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: metalux-receipt
+          path: metalux-receipt.json
+          if-no-files-found: error
 
       - name: "Commit append-only"
         run: |

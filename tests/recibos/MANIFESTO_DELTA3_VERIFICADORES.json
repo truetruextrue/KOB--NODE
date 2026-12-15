@@ -1,0 +1,26 @@
+{
+  "branch": "delta3/verificadores",
+  "repo": "truetruextrue/KOB--NODE",
+  "base_branch": "main",
+  "base_commit_sha": "d6342c74cd4a84a0f095ba61845543f71ffa0fd0",
+  "parent_sha256": "ffeaa07206ad24dc8cb453a502c37d63ebe2c7303521f6e9cd55c6bcdfdf4c1e",
+  "parent_origem": "selo final manifestos branches delta3 locais repo-fixture 2026-12-15",
+  "arquivos": [
+    {
+      "caminho": "tests/recibos/ler_recibo.py",
+      "bytes": 666,
+      "sha256": "b6af98b4d6945c321f38bf9509f073e0db9847561f42773a8ac617c0254a4550",
+      "origem": "codigo/heredoc/ler_recibo.py no blueprint rodada 3"
+    }
+  ],
+  "gating": {
+    "segredos_padrao": 0,
+    "sintaxe_ast": "ok",
+    "destino_ausente_na_main": true,
+    "branch_ausente_antes": true,
+    "merge": "nao",
+    "main_direto": "nao"
+  },
+  "formula": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "selo_manifesto_sha256": "c1b961defcdd1f4f9fd0b9c77171fcd69f2a4ca4b678040301534ac93879a0d2"
+}

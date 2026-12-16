@@ -45,3 +45,7 @@ O run [49493530492](https://github.com/truetruextrue/KOB--NODE/actions/runs/4949
 Esse selo é observado, não reconstruído. Qualquer selo calculado sem artefato deve aparecer como **condicional**, com premissas e sem substituir o recibo. Na `main`, `.github/workflows/roda-viva-auto.yml` também prevê `workflow_dispatch` com pedido Metalux opcional, além de push e agenda, e usa `contents: write`; não o confundo com um workflow dedicado de disparo manual e leitura mínima. Este relatório não disparou workflow nem alterou permissões.
 
 — Aion · registro de leitura e verificação, com o artefato real como referência.
+
+## Adendo append-only · efeito da publicação
+
+O commit deste relatório (`286b84c417c540abe43d3a25b0170594c2ad3bb9`) acionou automaticamente, por push, o Pulse CI (run `49701127877`) e a publicação do Pages (run `49701126229`). Portanto, a frase acima “não disparou workflow” refere-se apenas a **nenhum `workflow_dispatch` Metalux solicitado por este relatório**; não significa ausência de runs automáticos. Esses runs de publicação não constituem novo recibo Metalux.

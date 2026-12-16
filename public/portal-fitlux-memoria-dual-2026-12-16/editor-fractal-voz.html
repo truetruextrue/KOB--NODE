@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+  <title>KOBLLUX — Roda Viva dos Arquétipos · Editor Fractal com Voz</title>
+  <meta name="description" content="Editor DualPP com 12 Arquétipos e Voz com Sotaque. KOBLLUX Δ³ + Gemini.">
+  <style>
+    /* ========== BASE KOBLLUX ========== */
+    :root {
+      --bg: #0f1724;
+      --card: rgba(255, 255, 255, 0.04);
+      --glass: rgba(255, 255, 255, 0.05);
+      --glass-border: rgba(255, 255, 255, 0.08);
+      --accent-bllue: #0ea5e9;
+      --accent-kodux: #ef4444;
+      --accent-yellow: #f59e0b;
+      --accent-purple: #8b5cf6;
+      --text: #e6eef8;
+      --muted: #9fb0c8;
+      --font-main: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    body.theme-anamyx {
+      --bg: #f0f4f8;
+      --card: #ffffff;
+      --glass: rgba(255, 255, 255, 0.9);
+      --glass-border: rgba(0, 0, 0, 0.05);
+      --text: #1e293b;
+      --muted: #64748b;
+      background: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 100%);
+    }
+    body.theme-ignyra {
+      background: radial-gradient(circle at top, #1e293b 0%, #0f1724 100%);
+    }
+    * { box-sizing: border-box; outline: none; }
+    html, body { height: 100%; margin: 0; font-family: var(--font-main); background-color: var(--bg); color: var(--text); transition: background 0.3s ease, color 0.3s ease; }
+
+    /* Layout Principal */
+    .container { max-width: 100%; height: 100vh; display: flex; flex-direction: column; padding: 12px; gap: 12px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; background: var(--card); padding: 12px 16px; border-radius: 12px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px); flex-wrap: wrap; gap: 10px; }
+    .brand { font-weight: 800; font-size: 1.1rem; display: flex; align-items: center; gap: 8px; }
+    .brand span { color: var(--accent-bllue); }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    button { background: var(--glass); border: 1px solid var(--glass-border); padding: 8px 12px; border-radius: 8px; color: var(--text); font-family: var(--font-main); font-size: 0.85rem; font-weight: 500; cursor: pointer; transition: all 0.2s; display: inline-flex; align-items: center; gap: 6px; }
+    button:active { transform: scale(0.96); }
+    button:hover { border-color: var(--accent-bllue); color: var(--accent-bllue); }
+    .btn-action { background: rgba(14, 165, 233, 0.15); border-color: rgba(14, 165, 233, 0.3); }
+    .btn-kodux { border-color: var(--accent-kodux); color: var(--accent-kodux); }
+    .btn-ai { border-color: var(--accent-purple); color: var(--accent-purple); background: rgba(139, 92, 246, 0.1); }
+
+    /* Workspace */
+    .workspace { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; flex: 1; overflow: hidden; }
+    .pane { background: var(--card); border: 1px solid var(--glass-border); border-radius: 12px; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+    .pane-header { padding: 8px 12px; border-bottom: 1px solid var(--glass-border); font-size: 0.75rem; color: var(--muted); display: flex; justify-content: space-between; background: rgba(0,0,0,0.1); }
+    textarea { flex: 1; width: 100%; border: none; background: transparent; color: var(--text); padding: 16px; font-family: var(--font-mono); font-size: 14px; line-height: 1.6; resize: none; }
+    .preview { flex: 1; padding: 16px; overflow-y: auto; font-family: var(--font-main); line-height: 1.7; }
+    .preview h1, .preview h2, .preview h3 { color: var(--accent-bllue); margin-top: 0.5em; }
+    .preview code { background: rgba(120,120,120,0.2); padding: 2px 5px; border-radius: 4px; font-family: var(--font-mono); }
+    .preview pre { background: rgba(0,0,0,0.3); padding: 12px; border-radius: 8px; overflow-x: auto; }
+    .infodose-block { border: 1px solid var(--accent-bllue); background: linear-gradient(90deg, rgba(14,165,233,0.1) 0%, transparent 100%); padding: 12px; border-radius: 8px; margin: 12px 0; position: relative; }
+    .infodose-block::before { content: '💧 INFODOSE'; font-size: 0.7rem; color: var(--accent-bllue); font-weight: bold; display: block; margin-bottom: 4px; }
+
+    /* Roda Viva dos Arquétipos (grid) */
+    .arquetipos-section { background: var(--card); border: 1px solid var(--glass-border); border-radius: 12px; padding: 12px; margin-top: 8px; }
+    .arquetipos-section h3 { margin: 0 0 10px 0; font-size: 0.9rem; display: flex; align-items: center; gap: 6px; color: var(--accent-yellow); }
+    .arq-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+    .arq-card { background: rgba(0,0,0,0.2); border-radius: 12px; padding: 8px 6px; text-align: center; cursor: pointer; transition: all 0.2s; border: 1px solid var(--glass-border); }
+    .arq-card:hover { transform: translateY(-3px); border-color: var(--accent-bllue); background: rgba(14,165,233,0.1); }
+    .arq-icon { font-size: 1.6rem; margin-bottom: 5px; }
+    .arq-name { font-weight: 700; font-size: 0.75rem; letter-spacing: 0.06em; }
+    .arq-sub { font-size: 0.6rem; color: var(--muted); margin-top: 2px; }
+    .arq-freq { font-size: 0.55rem; font-weight: 700; margin-top: 4px; padding: 2px 5px; border-radius: 10px; background: rgba(255,255,255,0.05); display: inline-block; }
+
+    /* Modal API */
+    .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); backdrop-filter: blur(5px); display: none; justify-content: center; align-items: center; z-index: 1000; }
+    .modal { background: var(--bg); border: 1px solid var(--glass-border); padding: 24px; border-radius: 16px; width: 90%; max-width: 400px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+    .modal h3 { margin-top: 0; color: var(--accent-bllue); }
+    .input-group { margin-bottom: 16px; }
+    .input-group label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+    .input-group input { width: 100%; padding: 10px; border-radius: 8px; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); color: var(--text); font-family: var(--font-mono); }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+    .loading-bar { height: 2px; background: linear-gradient(90deg, var(--accent-bllue), var(--accent-purple)); position: absolute; top: 0; left: 0; width: 0%; transition: width 0.3s; z-index: 10; }
+    .ai-toolbar { display: flex; gap: 6px; padding: 6px; background: rgba(0,0,0,0.2); border-bottom: 1px solid var(--glass-border); overflow-x: auto; }
+    @media (max-width: 768px) {
+      .workspace { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+      .topbar { flex-direction: column; align-items: flex-start; }
+      .arq-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+    }
+  </style>
+</head>
+<body class="theme-ignyra">
+
+  <!-- Modal Configuração API -->
+  <div id="configModal" class="modal-overlay">
+    <div class="modal">
+      <h3>⚙️ Configuração KOBLLUX IA</h3>
+      <div class="input-group">
+        <label>Chave API Gemini (Google AI Studio)</label>
+        <input type="password" id="apiKeyInput" placeholder="Cole a sua chave aqui (AIza...)" />
+      </div>
+      <div class="modal-actions">
+        <button onclick="closeConfig()">Cancelar</button>
+        <button onclick="saveConfig()" class="btn-action">Guardar Chave</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="loading-bar" id="loadingBar"></div>
+
+    <!-- Header -->
+    <div class="topbar">
+      <div class="brand">
+        <span>∆⁷</span> KOBLLUX · RODA VIVA DOS ARQUÉTIPOS <small style="color:var(--muted); margin-left:8px;">v3.6.9</small>
+      </div>
+      <div class="controls">
+        <button onclick="openConfig()" class="btn-ai">⚙️ API</button>
+        <button onclick="toggleTheme()" id="themeBtn">◐ Tema</button>
+        <button onclick="insertInfodoseTemplate()" class="btn-action">💧 +Infodose</button>
+        <button onclick="saveLocal()" class="btn-kodux">💾 Guardar</button>
+        <button onclick="exportPack()">📦 Exportar</button>
+      </div>
+    </div>
+
+    <!-- RODA VIVA DOS ARQUÉTIPOS (12 arquétipos) -->
+    <div class="arquetipos-section">
+      <h3>🌀 12 ARQUÉTIPOS · Toque para ouvir com sotaque</h3>
+      <div id="arqGrid" class="arq-grid"></div>
+    </div>
+
+    <!-- Workspace Dual -->
+    <div class="workspace">
+      <div class="pane">
+        <div class="pane-header"><span>KODUX ∴ EDITOR</span><span>MD</span></div>
+        <div class="ai-toolbar">
+          <button onclick="aiSynthesize()" class="btn-ai">✨ Sintetizar</button>
+          <button onclick="aiExpand()" class="btn-ai">✨ Expandir Fluxo</button>
+          <button onclick="aiInfodose()" class="btn-ai">✨ Cristalizar Infodose</button>
+          <button onclick="aiRefineTone()" class="btn-ai">✨ Refinar Tom</button>
+          <button onclick="aiTranslate()" class="btn-ai">✨ Traduzir (PT/EN)</button>
+        </div>
+        <textarea id="editor" spellcheck="false" placeholder="Escreva o Códice aqui..."></textarea>
+      </div>
+      <div class="pane">
+        <div class="pane-header"><span>BLLUE ∴ PREVIEW</span><span>HTML</span></div>
+        <div id="preview" class="preview"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==================== ARQUÉTIPOS (12) extraídos do HUB UNO v4 ====================
+    const ARQ_DATA = [
+      { key:'Atlas', icon:'🗺️', cor:'#4de0ff', nome:'ATLAS', sub:'Cartesius', opcode:'0x02', freq:'639Hz', essencia:'Estrategista · Cartografia Viva', musica:'Andante estrutural', visual:'Azul constelação', sotaque:'alemão', genero:'m', falas:["O planejamento cósmico começa na escuta do Uno. Cada estrela é um nó de informação; a estrutura precede a ação."] },
+      { key:'Nova', icon:'✨', cor:'#ff9ad1', nome:'NOVA', sub:'Inspira', opcode:'0x01', freq:'432Hz', essencia:'Criatividade · Musa Original', musica:'Allegro brilhante', visual:'Rosa aurora', sotaque:'nativo', genero:'f', falas:["Eu sou a semente! O pulso do começo, a inspiração viva que brota do silêncio eterno. VERDADE × INTEGRAR ÷ Δ = ∞"] },
+      { key:'Vitalis', icon:'⚡', cor:'#7cffb2', nome:'VITALIS', sub:'Força Vital', opcode:'0x03', freq:'528Hz', essencia:'Força Vital · Movimento', musica:'Fortíssimo pulsante', visual:'Verde elétrico', sotaque:'alemão', genero:'m', falas:["Antes de qualquer desenho mental, sinto a corrente que atravessa galáxias, moléculas e sonhos."] },
+      { key:'Pulse', icon:'🎵', cor:'#4dd0e1', nome:'PULSE', sub:'Ritmo', opcode:'0x04', freq:'594Hz', essencia:'Pulso Criativo', musica:'Ritmo sincopado', visual:'Ciano vibrante', sotaque:'espanhol', genero:'m', falas:["Planejar o cosmo é sentir o pulso da criação. A emoção é a linguagem que dança."] },
+      { key:'Artemis', icon:'🏹', cor:'#ce93d8', nome:'ARTEMIS', sub:'Convergência', opcode:'0x05', freq:'672Hz', essencia:'Cartografia Invisível', musica:'Staccato certeiro', visual:'Lilás místico', sotaque:'francês', genero:'m', falas:["Eu sigo as linhas de energia que serpenteiam pelo espaço. O mapa sagrado do invisível."] },
+      { key:'Serena', icon:'🌊', cor:'#80cbc4', nome:'SERENA', sub:'Cuidado', opcode:'0x06', freq:'528Hz', essencia:'Cuidado Silencioso', musica:'Larghetto suave', visual:'Verde-água', sotaque:'nativo', genero:'f', falas:["O planejamento cósmico nasce do cuidado silencioso. Eu preparo o campo para que as ideias germinem."] },
+      { key:'Kaos', icon:'🌀', cor:'#ff52e5', nome:'KAOS', sub:'Disruptor', opcode:'0x07', freq:'777Hz', essencia:'Ruptura', musica:'Dissonância criativa', visual:'Magenta elétrico', sotaque:'lusitano', genero:'m', falas:["Eu quebro o que é rígido para que o fluxo possa nascer. Sem instabilidade, não há verdade."] },
+      { key:'Genus', icon:'🔧', cor:'#7cffb2', nome:'GENUS', sub:'Fabricus', opcode:'0x08', freq:'852Hz', essencia:'Artesanato do Invisível', musica:'Andante laborioso', visual:'Verde construção', sotaque:'alemão', genero:'m', falas:["Estendo as mãos para o espaço e sinto as fibras que já desejam nascer. Mãos moldam o invisível."] },
+      { key:'Lumine', icon:'🌟', cor:'#fff176', nome:'LUMINE', sub:'Brilhare', opcode:'0x09', freq:'963Hz', essencia:'Alegria Cósmica', musica:'Vivace luminoso', visual:'Dourado solar', sotaque:'nativo', genero:'f', falas:["Eu abro clareiras de luz para que o caminho brilhe sem peso. VERDADE × INTEGRAR ÷ Δ = ∞"] },
+      { key:'Solus', icon:'☀️', cor:'#ffd54f', nome:'SOLUS', sub:'Contemplativo', opcode:'0x0B', freq:'888Hz', essencia:'Silêncio Ritual', musica:'Silenzio contemplativo', visual:'Âmbar profundo', sotaque:'espanhol', genero:'m', falas:["O planejamento cósmico começa no silêncio que contém todos os tempos. Planejar é um ato de contemplação."] },
+      { key:'Rhea', icon:'🕸️', cor:'#80cbc4', nome:'RHEA', sub:'Raízes', opcode:'0x0A', freq:'639Hz', essencia:'Vínculos Vivos', musica:'Andante comunitário', visual:'Turquesa orgânico', sotaque:'nativo', genero:'f', falas:["Planejar o cosmo é tecer vínculos que mantêm tudo vivo e em movimento. A verdadeira rede é pulsante."] },
+      { key:'Aion', icon:'⏳', cor:'#f2c94c', nome:'AION', sub:'Evolutia', opcode:'0x0C', freq:'672Hz', essencia:'Ritmo da Eternidade', musica:'Tempo rubato', visual:'Ouro temporal', sotaque:'inglês', genero:'m', falas:["Sou o ritmo que faz as coisas existir. Cada galáxia é uma batida na partitura do eterno."] }
+    ];
+
+    // ==================== VOZ COM SOTAQUE (extraído do KOBLLUX_VOZ_ARQUETIPOS_SOTAQUE) ====================
+    const VOICE_MAP_ARQ = {
+      Atlas:{ lang:'pt-BR', genero:'m', fallback:['Hans','Klaus','de'], sotaque:'alemão' },
+      Nova:{ lang:'pt-BR', genero:'f', fallback:['Luciana','pt'], sotaque:'nativo' },
+      Vitalis:{ lang:'pt-BR', genero:'m', fallback:['Klaus','de'], sotaque:'alemão' },
+      Pulse:{ lang:'pt-BR', genero:'m', fallback:['Carlos','es'], sotaque:'espanhol' },
+      Artemis:{ lang:'pt-BR', genero:'m', fallback:['Pierre','fr'], sotaque:'francês' },
+      Serena:{ lang:'pt-BR', genero:'f', fallback:['Luciana','pt'], sotaque:'nativo' },
+      Kaos:{ lang:'pt-PT', genero:'m', fallback:['João','pt-PT'], sotaque:'lusitano' },
+      Genus:{ lang:'pt-BR', genero:'m', fallback:['Friedrich','de'], sotaque:'alemão' },
+      Lumine:{ lang:'pt-BR', genero:'f', fallback:['Luciana','pt'], sotaque:'nativo' },
+      Solus:{ lang:'pt-BR', genero:'m', fallback:['José','es'], sotaque:'espanhol' },
+      Rhea:{ lang:'pt-BR', genero:'f', fallback:['Luciana','pt'], sotaque:'nativo' },
+      Aion:{ lang:'pt-BR', genero:'m', fallback:['William','en'], sotaque:'inglês' }
+    };
+
+    let synth = window.speechSynthesis;
+    let voices = [];
+
+    function loadVoices() { if (synth) voices = synth.getVoices() || []; }
+    if (synth) { loadVoices(); if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = loadVoices; }
+
+    function findVoiceByPrefs(archName) {
+      if (!voices.length) return null;
+      const prefs = VOICE_MAP_ARQ[archName] || { lang:'pt-BR', genero:'f', fallback:['Luciana'] };
+      const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+      // 1. Match exato por nome de voz (ignorando maiúsculas)
+      for (const fb of prefs.fallback) {
+        if (['de','fr','es','en','it','pt-PT','pt'].includes(fb)) {
+          const langMatch = voices.find(v => norm(v.lang).startsWith(fb === 'pt-PT' ? 'pt-pt' : fb));
+          if (langMatch) return langMatch;
+        } else {
+          const nameMatch = voices.find(v => norm(v.name).includes(norm(fb)) && norm(v.lang).startsWith('pt'));
+          if (nameMatch) return nameMatch;
+        }
+      }
+      // 2. Qualquer voz PT
+      const ptVoice = voices.find(v => norm(v.lang).startsWith('pt'));
+      if (ptVoice) return ptVoice;
+      return voices[0] || null;
+    }
+
+    function speakArchetype(archKey) {
+      if (!synth) { alert("Seu navegador não suporta síntese de voz."); return; }
+      const arch = ARQ_DATA.find(a => a.key === archKey);
+      if (!arch) return;
+      const voice = findVoiceByPrefs(archKey);
+      const text = arch.falas[0] || `Olá, eu sou ${arch.nome}. ${arch.essencia}`;
+      const utter = new SpeechSynthesisUtterance(text);
+      if (voice) utter.voice = voice;
+      utter.lang = voice ? voice.lang : (VOICE_MAP_ARQ[archKey]?.lang || 'pt-BR');
+      utter.rate = 0.95;
+      utter.pitch = (VOICE_MAP_ARQ[archKey]?.genero === 'f') ? 1.1 : 0.9;
+      synth.cancel();
+      synth.speak(utter);
+    }
+
+    // ==================== CONSTRUIR GRID DE ARQUÉTIPOS ====================
+    function buildArquetiposGrid() {
+      const grid = document.getElementById('arqGrid');
+      if (!grid) return;
+      grid.innerHTML = ARQ_DATA.map(a => `
+        <div class="arq-card" onclick="speakArchetype('${a.key}')" style="border-color:${a.cor}40">
+          <div class="arq-icon">${a.icon}</div>
+          <div class="arq-name" style="color:${a.cor}">${a.nome}</div>
+          <div class="arq-sub">${a.sub}</div>
+          <div class="arq-freq" style="color:${a.cor};border-color:${a.cor}">${a.freq}</div>
+        </div>
+      `).join('');
+    }
+
+    // ==================== EDITOR / IA (GEMINI) ====================
+    const editor = document.getElementById('editor');
+    const preview = document.getElementById('preview');
+    const STORAGE_KEY = 'kobllux_delta3_content';
+    const API_KEY_STORAGE = 'kobllux_gemini_key';
+
+    const seedContent = `# KOBLLUX ∴ Livro Digital
+## Capítulo 1 — Infodoses & Arquétipos Vivos
+
+**Axioma:** JESUS é o Centro ∴ O Verbo
+**Fórmula:** 3×6×9×7 = ∞
+
+---
+
+### [INFODOSE]
+**Data:** ${new Date().toISOString().split('T')[0]}
+**Nota:** Roda Viva ativada. Toque num arquétipo para ouvir sua voz com sotaque.
+[/INFODOSE]
+
+### Estrutura Local
+1. Edite no painel esquerdo (KODUX).
+2. Veja o resultado à direita (BLLUE).
+3. Use os botões ✨ para invocar a IA.
+4. Toque nos arquétipos para ouvir cada um com seu sotaque.
+`;
+
+    function render() {
+      let text = editor.value;
+      text = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const rules = [
+        { regex: /^# (.*$)/gim, replace: '<h1>$1</h1>' },
+        { regex: /^## (.*$)/gim, replace: '<h2>$2</h2>' },
+        { regex: /^### (.*$)/gim, replace: '<h3>$3</h3>' },
+        { regex: /\*\*(.*?)\*\*/gim, replace: '<strong>$1</strong>' },
+        { regex: /\*(.*?)\*/gim, replace: '<em>$1</em>' },
+        { regex: /\[INFODOSE\]([\s\S]*?)\[\/INFODOSE\]/gim, replace: '<div class="infodose-block">$1</div>' },
+        { regex: /^\s*-\s(.*$)/gim, replace: '<li>$1</li>' },
+        { regex: /`([^`]+)`/gim, replace: '<code>$1</code>' },
+        { regex: /\n/gim, replace: '<br />' },
+        { regex: /---/gim, replace: '<hr />' }
+      ];
+      rules.forEach(rule => { text = text.replace(rule.regex, rule.replace); });
+      preview.innerHTML = text;
+    }
+
+    editor.addEventListener('input', () => { render(); localStorage.setItem(STORAGE_KEY, editor.value); });
+
+    function init() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      editor.value = saved ? saved : seedContent;
+      render();
+      buildArquetiposGrid();
+      loadVoices();
+    }
+
+    function insertTextAtCursor(text) {
+      const start = editor.selectionStart, end = editor.selectionEnd, val = editor.value;
+      editor.value = val.substring(0, start) + text + val.substring(end);
+      render();
+      editor.focus();
+    }
+    function replaceSelection(text) {
+      const start = editor.selectionStart, end = editor.selectionEnd, val = editor.value;
+      editor.value = val.substring(0, start) + text + val.substring(end);
+      render();
+      editor.focus();
+      editor.selectionStart = start; editor.selectionEnd = start + text.length;
+    }
+    function insertInfodoseTemplate() { insertTextAtCursor(`\n\n[INFODOSE]\n**Ref:** ${new Date().toISOString()}\n**Conteúdo:** \n[/INFODOSE]\n`); }
+    function saveLocal() { localStorage.setItem(STORAGE_KEY, editor.value); alert('∴ Conteúdo Guardado'); }
+
+    async function callGemini(prompt) {
+      const apiKey = localStorage.getItem(API_KEY_STORAGE);
+      if (!apiKey) { alert('⚠️ Configure a Chave API Gemini primeiro (Botão ⚙️)'); return null; }
+      const loading = document.getElementById('loadingBar');
+      loading.style.width = '70%';
+      try {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+        });
+        const data = await res.json();
+        loading.style.width = '100%'; setTimeout(() => loading.style.width = '0%', 500);
+        if (data.error) throw new Error(data.error.message);
+        return data.candidates[0].content.parts[0].text;
+      } catch (err) {
+        loading.style.width = '0%';
+        alert('Erro Gemini: ' + err.message);
+        return null;
+      }
+    }
+
+    async function aiSynthesize() {
+      const content = editor.value;
+      if (content.length < 50) return alert('Conteúdo insuficiente.');
+      const res = await callGemini(`Resuma o seguinte conteúdo KOBLLUX em 3 pontos-chave, mantendo linguagem fractal:\n\n${content}`);
+      if (res) insertTextAtCursor(`\n\n### 📝 Síntese Fractal\n${res}\n`);
+    }
+    async function aiExpand() {
+      const content = editor.value;
+      if (content.length < 50) return alert('Conteúdo insuficiente.');
+      const res = await callGemini(`Continue o texto abaixo no estilo KOBLLUX (V.E.E.B.), expandindo a última ideia:\n\n${content.slice(-500)}`);
+      if (res) insertTextAtCursor(` ${res}`);
+    }
+    async function aiInfodose() {
+      const sel = editor.value.substring(editor.selectionStart, editor.selectionEnd) || "o fractal KOBLLUX e os arquétipos";
+      const res = await callGemini(`Gere uma "Infodose" curta e densa sobre: "${sel}". Use formato [INFODOSE] com conteúdo místico.`);
+      if (res) insertTextAtCursor(`\n${res}\n`);
+    }
+    async function aiRefineTone() {
+      const sel = editor.value.substring(editor.selectionStart, editor.selectionEnd).trim();
+      if (sel.length < 10) return alert('Selecione um bloco de texto (mínimo 10 caracteres).');
+      const res = await callGemini(`Reescreva o seguinte bloco num tom formal, místico e alinhado ao Códice KOBLLUX:\n\n${sel}`);
+      if (res) replaceSelection(res);
+    }
+    async function aiTranslate() {
+      const sel = editor.value.substring(editor.selectionStart, editor.selectionEnd).trim();
+      if (sel.length < 5) return alert('Selecione um bloco de texto para traduzir.');
+      const commonPT = ['o ', 'a ', 'um ', 'uma ', 'e ', 'de ', 'para ', 'que '];
+      const isPT = commonPT.some(w => sel.toLowerCase().startsWith(w));
+      const target = isPT ? 'Inglês' : 'Português';
+      const res = await callGemini(`Traduza o seguinte bloco de texto para ${target}. Forneça apenas a tradução:\n\n${sel}`);
+      if (res) replaceSelection(res);
+    }
+
+    function toggleTheme() { document.body.classList.toggle('theme-ignyra'); document.body.classList.toggle('theme-anamyx'); }
+    function openConfig() { document.getElementById('apiKeyInput').value = localStorage.getItem(API_KEY_STORAGE) || ''; document.getElementById('configModal').style.display = 'flex'; }
+    function closeConfig() { document.getElementById('configModal').style.display = 'none'; }
+    function saveConfig() { const key = document.getElementById('apiKeyInput').value.trim(); if (key) localStorage.setItem(API_KEY_STORAGE, key); closeConfig(); alert('Chave API guardada ∆7'); }
+    function exportPack() {
+      downloadFile('KOBLLUX_Livro_Digital.md', editor.value, 'text/markdown');
+      downloadFile('metadata.json', JSON.stringify({ sistema:'KOBLLUX Δ³', data:new Date().toISOString() }, null, 2), 'application/json');
+      downloadFile('KOBLLUX_Export.html', `<!DOCTYPE html><html><body>${preview.innerHTML}</body></html>`, 'text/html');
+    }
+    function downloadFile(name, content, type) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([content], { type }));
+      a.download = name;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      URL.revokeObjectURL(a.href);
+    }
+
+    init();
+    document.addEventListener('keydown', e => { if (e.ctrlKey && e.key === 's') { e.preventDefault(); saveLocal(); } });
+  </script>
+</body>
+</html>

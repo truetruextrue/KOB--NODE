@@ -1,0 +1,78 @@
+{
+  "schema": "kobllux.delta3.memory-seal.v1",
+  "algoritmo": "SHA-256",
+  "canonicalizacao": "JSON UTF-8, sort_keys=True, separators=(comma,colon), ensure_ascii=False aplicado apenas a payload",
+  "payload_sha256": "f12b697d06107a3182e4e8439adc2132da174cd24abfae7c228b233df226f550",
+  "payload": {
+    "titulo": "KOBLLUX Δ³ — selo de memória do cristal fractal vivo",
+    "registrado_em": "2026-11-29T00:17:36-03:00",
+    "operacao": "0×03 DETECTAR → CORRELACIONAR → 0×06 INTEGRAR → CORRELACIONAR → 0×09 EXPANDIR → CORRELACIONAR → 0×07 SELAR → CORRELACIONAR → repetir",
+    "leitura": "OLHA⁰ → DIANTE¹ → DISSO² → PODE SER VER³ → ISSO⁴: observar a evidência antes de concluir e selar.",
+    "formula_simbolica": "VERDADE × INTEGRAR ÷ Δ = ∞",
+    "conta_numerica": "3 × 6 × 9 × 7 = 1134",
+    "artefatos_sha256": {
+      "KOBLLUX_DELTA3_animacao.zip": "bf3cd292323faf5a3258f0da57cfd3f4233fd76c46fdd9fd340649be2591873c",
+      "KOBLLUX_DELTA3_ciclo.gif": "0bf2f7aede9cd8a60fc9d1fc4c342f79cc948b9ec64a71b737a4a78735575857",
+      "KOBLLUX_DELTA3_ciclo.mp4": "8cedfe19fe840ffc9ea4a2575c6aabfce97c7c4291788a0adad85341295faeca"
+    },
+    "artefatos_internos_sha256": {
+      "cycle.json": "2c12797b858e25f19d4df375e0e29d2ff0217eef303c69a6e0c07e821b3d40f4",
+      "spritesheet-work-v2.png": "7e49899ee7a3e831d864932a7147bf00f0b496bcbe1e485ef90a4684fdabb3ee"
+    },
+    "ciclo": {
+      "ordem": [
+        "DETECTAR",
+        "CORRELACIONAR",
+        "INTEGRAR",
+        "CORRELACIONAR",
+        "EXPANDIR",
+        "CORRELACIONAR",
+        "SELAR",
+        "CORRELACIONAR"
+      ],
+      "quadros": 32,
+      "duracao_declarada_por_quadro_ms": 155,
+      "duracao_total_declarada_ms": 4960,
+      "duracao_gif_observada_ms": 4800,
+      "duracao_mp4_observada_ms": 4800,
+      "nota": "O tempo no JSON (4960 ms) diverge do GIF/MP4 (4800 ms); GIF usa 150 ms por quadro."
+    },
+    "capturas": [
+      {
+        "arquivo": "IMG_20261128_235040.jpg",
+        "sha256": "ef2cfca77f7fe0e1ff7e77c9e17949ea116fb07f348694a6a7df77fe372b6f8e",
+        "nome_sugere_data": "20261128",
+        "hora_visivel_sem_data_confirmada": "23:40",
+        "evidencia": "botão + do compositor, destacado em vermelho"
+      },
+      {
+        "arquivo": "IMG_20261128_235715.jpg",
+        "sha256": "5794d6e896fe6036fa330450a0ab1dccfc4203dd3f583060d9508d8c7e4fdea5",
+        "nome_sugere_data": "20261128",
+        "hora_visivel_sem_data_confirmada": "23:37",
+        "evidencia": "ícone da área de transferência do teclado, com URL /runtime/ visível"
+      },
+      {
+        "arquivo": "IMG_20261129_000031.jpg",
+        "sha256": "e574c1fed581096f3c7241f99cebc505862675dbe679c3e7b76485c1b88bd540",
+        "nome_sugere_data": "20261129",
+        "hora_visivel_sem_data_confirmada": "23:58",
+        "evidencia": "faixa de sugestões do teclado destacada; palavras visíveis: I, You, The"
+      },
+      {
+        "arquivo": "IMG_20261129_001334.jpg",
+        "sha256": "169d39c3099c5245b869baa98bf689a7f0dc965be4d4972232a556d5bed00645",
+        "nome_sugere_data": "20261129",
+        "hora_visivel_sem_data_confirmada": "23:37",
+        "evidencia": "histórico da área de transferência com URLs /runtime/ e /runtime/action e item ATIVAR.sh"
+      }
+    ],
+    "painel_observado": "http://127.0.0.1:8765/painel/ em capturas; localhost do dispositivo retratado, sem acesso a esse servidor a partir deste ambiente.",
+    "vinculo_historico": {
+      "referencia": "analise_fractal_lei_viva.txt",
+      "sha256_listado_no_index": "dd332ac641bba26d88c8c3f9dc08c21cc1d61dd0a97d769193abc0ebb3fdf9c3",
+      "verificacao": "Hash herdado do index.json; arquivo original de texto não fornecido para recomputar; timestamp da instrução histórica 2025-10-03 23:21:00 -0300 não é a data deste registro."
+    },
+    "limites": "O selo certifica os bytes examinados aqui, não prova atualização do aplicativo Android, do _rastro, do EVER_TREE ou da memória interna da conta. Datas dos nomes dos JPEGs e horas exibidas não foram tomadas como horários EXIF."
+  }
+}

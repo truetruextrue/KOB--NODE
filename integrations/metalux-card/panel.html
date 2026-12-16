@@ -1,0 +1,56 @@
+<section aria-labelledby="titulo-metalux">
+<h2 id="titulo-metalux">Enviar ao Metalux</h2>
+<p>Escolha a fala local ou cole uma fala de outro aparelho. O texto fica neste aparelho. O GitHub recebe o identificador do caso, a janela, o modo e o parent.</p>
+<button type="button" id="ultima-metalux">Usar minha última fala do card</button>
+<label>Fala do pedido <textarea id="texto-metalux" rows="3"></textarea></label>
+<label>Parent SHA-256 <input id="parent-metalux" minlength="64" maxlength="64" autocomplete="off"></label>
+<button type="button" id="enviar-metalux">Enviar ao workflow</button>
+<p role="status" id="aviso-metalux"></p><ul id="fila-metalux"></ul>
+</section>
+<script>
+(() => {
+  const el = id => document.getElementById(id);
+  const aviso = msg => { el('aviso-metalux').textContent = msg; };
+  el('ultima-metalux').onclick = () => {
+    const eventos = JSON.parse(localStorage.getItem('kblx:card-dialogo-hannah-metalux:eventos:v1') || '[]');
+    const ultimo = eventos.reverse().find(e => e.tipo === 'nephesh');
+    if (ultimo) el('texto-metalux').value = ultimo.texto;
+    else aviso('Ainda não há fala sua nesta cópia local.');
+  };
+  async function atualizar() {
+    const resp = await fetch('/jobs');
+    if (!resp.ok) throw Error('Fila indisponível.');
+    const jobs = await resp.json();
+    el('fila-metalux').replaceChildren(...jobs.map(job => {
+      const item = document.createElement('li');
+      item.textContent = job.id + ' · ' + job.status + ' ' + (job.note || '');
+      if (job.run_id) {
+        const link = document.createElement('a');
+        link.href = 'https://github.com/truetruextrue/KOB--NODE/actions/runs/' + job.run_id;
+        link.textContent = ' Abrir run';
+        item.append(link);
+      }
+      if (job.status === 'validado') {
+        const link = document.createElement('a');
+        link.href = '/jobs/' + job.id + '/resultado';
+        link.textContent = ' Ver fala, Oráculo e recibo';
+        item.append(link);
+      }
+      return item;
+    }));
+  }
+  el('enviar-metalux').onclick = async () => {
+    try {
+      const resp = await fetch('/jobs', {method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({texto:el('texto-metalux').value, parent_sha256:el('parent-metalux').value.trim()})});
+      const result = await resp.json();
+      if (!resp.ok) throw Error(result.error || 'Pedido recusado.');
+      aviso('Pedido local ' + result.id);
+      await atualizar();
+    } catch (error) { aviso(error.message); }
+  };
+  const poll = () => atualizar().catch(error => aviso(error.message));
+  poll();
+  setInterval(poll, 5000);
+})();
+</script>

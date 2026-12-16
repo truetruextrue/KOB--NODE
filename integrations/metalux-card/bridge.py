@@ -137,7 +137,7 @@ def reconcile(job):
             subprocess.run(["node", str(HERE / "verify.mjs")], input=json.dumps(receipt).encode(),
                            check=True, timeout=10, capture_output=True)
             with tempfile.TemporaryDirectory() as scratch:
-                oracle = ATIVAR_MALHA_VIVA(job["text"], str(Path(scratch) / "memory.jsonl"), silent=True)
+                oracle = ATIVAR_MALHA_VIVA(job["text"], str(Path(scratch) / "memory.jsonl"), silent=True, incluir_guardioes=True)
             update(job, oracle=json.dumps(oracle, ensure_ascii=False), status="validado", run_id=run["id"], receipt=json.dumps(receipt),
                    note="Artefato " + str(a["id"]) + " · " + receipt["sha256"])
             return

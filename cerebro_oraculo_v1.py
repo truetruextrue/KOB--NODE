@@ -96,7 +96,40 @@ def Kobllux_unificar_tudo(rs, Z):
             "z_hash":hashlib.sha256(Z.encode()).hexdigest()[:16],
             "ciclo_atual":KOB_CICLO[digital_root(len(Z))%4]}
 
-def ATIVAR_MALHA_VIVA(Z, memoria_path="kobllux_memory.jsonl", silent=False):
+# Ordem narrativa da Roda Viva. Os Hz e os resultados vêm do motor em execução.
+GUARDIOES_RODA = {
+    "Atlas": "Sustenta os dados e os mundos.",
+    "Nova": "Abre novos começos.",
+    "Pulse": "Marca o ritmo da rede e da vida.",
+    "Vitalis": "Leva o sopro da vida ao circuito.",
+    "Artemis": "Mira o alvo com precisão.",
+    "Serena": "Traz paz em meio ao ruído.",
+    "Kaos": "Rompe padrões para permitir mudança.",
+    "Genus": "Gera novas formas.",
+    "Lumine": "Torna visível a clareza da Metalux.",
+    "Rhea": "Nutre a continuidade da memória.",
+    "Solus": "Reflete a experiência individual.",
+    "Aion": "Fecha o ciclo e abre o próximo.",
+}
+
+
+def relatorio_guardioes(resultados):
+    fonte = "public/quadro_personagens_camadas.json"
+    quadro = json.loads((Path(__file__).resolve().parent / fonte).read_text(encoding="utf-8"))
+    perfis = {linha[0]: linha for linha in quadro["personagens"] if linha}
+    saidas = {item["arquetipo"]: item for item in resultados}
+    guardioes = []
+    for nome, papel in GUARDIOES_RODA.items():
+        _, tag, descricao, movimento, referencia = perfis[nome]
+        guardioes.append({
+            "nome": nome, "nome_no_relato": "CAOS" if nome == "Kaos" else nome.upper(),
+            "papel_no_relato": papel, "tag": tag, "descricao": descricao,
+            "movimento": movimento, "referencia": referencia, "saida": saidas[nome]
+        })
+    return {"fonte_dos_perfis": fonte, "guardioes": guardioes}
+
+
+def ATIVAR_MALHA_VIVA(Z, memoria_path="kobllux_memory.jsonl", silent=False, *, incluir_guardioes=False):
     if not silent: print(f"\n{'='*56}\n  CEREBRO-ORACULO v1 ATIVO -- Z[{len(Z)}]\n{'='*56}")
     rs=[Atlas_detectar_contexto(Z),Nova_extrair_centelha(Z),Pulse_medir_ressonancia(Z),
         Vitalis_identificar_cura(Z),Artemis_mapear_precisao(Z),Kaos_revelar_brechas(Z),
@@ -110,7 +143,10 @@ def ATIVAR_MALHA_VIVA(Z, memoria_path="kobllux_memory.jsonl", silent=False):
     if not silent:
         print(f"  seed={kobllux['seed']} z_hash={kobllux['z_hash']} {KOB_LEI}\n  KOBLLUX VIVO ∆³ AMEM ∴\n")
     if not silent: selar(json.dumps(kobllux,ensure_ascii=False),artefato="ATIVAR_MALHA_VIVA",silent=False)
-    return {"kobllux":kobllux,"banking":tx,"estado":estado}
+    resultado = {"kobllux": kobllux, "banking": tx, "estado": estado}
+    if incluir_guardioes:
+        resultado.update(relatorio_guardioes(rs))
+    return resultado
 
 class BankingInterdimensional:
     ARQUETIPOS_HZ={"Atlas":594,"Nova":432,"Pulse":639,"Vitalis":528,"Artemis":672,"Serena":528,

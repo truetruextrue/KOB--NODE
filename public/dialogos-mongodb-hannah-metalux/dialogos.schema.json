@@ -1,0 +1,1 @@
+{"colecao":"dialogos","personagem":"hannah-metalux","append_only":true,"campos":{"personagem":"string","autor":"string","fala":"string","direto":"string","reverso":"string","fase":"3|6|9|7","parent_sha256":"string","receipt_sha256":"string","ts":"ISO8601","origem":"CARD-HANNAH-METALUX"},"indice":["personagem","ts"]}

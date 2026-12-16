@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no"/>
+<title>UNO • Face of Shannon • KOBLLUX ∆1</title>
+<style>
+  :root{
+    --bg:#05080a; --ink:#e2e8f0; --mut:#94a3b8; --line:#273449;
+    --aqua:#22d3ee; --gold:#eab308; --vio:#8b5cf6; --ok:#10b981; --warn:#f59e0b; --err:#ef4444;
+    --panel:rgba(11,18,32,.92);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace}
+  .wrap{display:grid;grid-template-rows:auto 1fr auto;min-height:100vh}
+  header,footer{padding:10px 14px;border-bottom:1px solid var(--line)}
+  footer{border-top:1px solid var(--line);border-bottom:none;text-align:center;font-size:12px;color:var(--mut)}
+  h1,h2,h3{margin:.2rem 0}
+  .row{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+  .right{margin-left:auto}
+  .tag{border:1px solid #22d3ee66;color:#22d3ee;border-radius:999px;padding:.15rem .6rem;font-size:.75rem}
+  .badge{border:1px solid #eab30866;color:#eab308;border-radius:999px;padding:.15rem .6rem;font-size:.75rem}
+  .panel{max-width:1100px;margin:12px auto;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--panel);backdrop-filter:blur(8px)}
+  .grid{display:grid; gap:10px}
+  .cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .k{font-size:12px;color:#cbd5e1}
+  .v{font-size:12px;opacity:.95}
+  .ok{color:var(--ok)} .warn{color:var(--warn)} .err{color:var(--err)}
+  .btn{appearance:none;border:1px solid #3b495e;background:#0c1320;color:#dbeafe;padding:8px 12px;border-radius:10px;font-weight:700;cursor:pointer}
+  .btn:hover{border-color:#5b6b86}
+  .mini{font-size:12px;color:#93c5fd}
+  .code{white-space:pre-wrap;background:#07101a;border:1px solid #163047;border-radius:10px;padding:10px;color:#d1fae5;font-size:12px}
+  .list{display:grid;gap:8px}
+  .item{padding:8px;border:1px solid #1f2b3f;border-radius:10px;background:#0b1220}
+  .bar{height:8px;border-radius:999px;background:#0e1726;border:1px solid #1e293b;overflow:hidden}
+  .fill{height:100%;background:linear-gradient(90deg,#10b981,#22d3ee,#8b5cf6)}
+  textarea{width:100%;min-height:140px;background:#07101a;color:#dbeafe;border:1px solid #163047;border-radius:10px;padding:10px;outline:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="row">
+      <h1 style="margin:0;color:#22d3ee;text-shadow:0 0 8px rgba(34,211,238,.5)">KOBLLUX • UNO • Face of Shannon</h1>
+      <span class="tag">3|6|9 → ∆1</span>
+      <span class="right mini">Lei: VERDADE × INTEGRAR ÷ ∆ = ♾️</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ESTADO / FONTE -->
+    <section class="panel">
+      <h3>Estado da Árvore Viva</h3>
+      <div class="grid cols-2">
+        <div>
+          <div class="k">ciclo</div>
+          <div class="v" id="v-ciclo">—</div>
+        </div>
+        <div>
+          <div class="k">rastro</div>
+          <div class="v" id="v-rastro">EVER_TREE/∆7/GENESIS</div>
+        </div>
+        <div>
+          <div class="k">timestamp</div>
+          <div class="v" id="v-ts">—</div>
+        </div>
+        <div>
+          <div class="k">sha256 (painel/externo)</div>
+          <div class="v" id="v-sha">—</div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn" id="btn-sync">Sync (status_delta.json)</button>
+        <button class="btn" id="btn-prompts">Carregar Prompts 9:19.5</button>
+        <span id="sync-msg" class="mini">modo: offline-safe (403 tolerado)</span>
+      </div>
+    </section>
+
+    <!-- 36 POLOS -->
+    <section class="panel">
+      <h3>Verificação 36/36 — polos6 × potenciais9</h3>
+      <div class="grid cols-3">
+        <div>
+          <div class="k">polos6_base (len)</div>
+          <div class="v" id="v-p6">—</div>
+        </div>
+        <div>
+          <div class="k">potenciais9_base (len)</div>
+          <div class="v" id="v-p9">—</div>
+        </div>
+        <div>
+          <div class="k">combinações (6×9)</div>
+          <div class="v" id="v-36">—</div>
+        </div>
+      </div>
+      <div class="code" id="pairs-preview">—</div>
+    </section>
+
+    <!-- PROMPTS -->
+    <section class="panel">
+      <h3>Prompts TRINITY 9:19.5</h3>
+      <div class="list" id="prompts-list">
+        <div class="item mini">vazio (clique em “Carregar Prompts 9:19.5”)</div>
+      </div>
+    </section>
+
+    <!-- FACE OF SHANNON (ENTROPIA) -->
+    <section class="panel">
+      <h3>Face of Shannon — entropia do seu input (bits/caractere)</h3>
+      <label class="mini" for="txt">Cole texto/código/narrativa (a HUD calcula entropia e selagem local):</label>
+      <textarea id="txt" placeholder="Cole aqui…"></textarea>
+      <div class="grid cols-3" style="margin-top:10px">
+        <div>
+          <div class="k">tamanho</div>
+          <div class="v" id="v-n">0</div>
+        </div>
+        <div>
+          <div class="k">entropia (H)</div>
+          <div class="v" id="v-H">0.000</div>
+        </div>
+        <div>
+          <div class="k">H normalizado (%)</div>
+          <div class="v" id="v-Hn">0%</div>
+        </div>
+      </div>
+      <div class="bar" style="margin-top:6px"><div id="bar-H" class="fill" style="width:0%"></div></div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn" id="btn-analyze">Analisar</button>
+        <button class="btn" id="btn-seal">Selar ∆1 (baixar SELO)</button>
+        <span class="mini">Shannon: mais diversidade → maior H</span>
+      </div>
+    </section>
+
+    <!-- LOG EVER_TREE LOCAL -->
+    <section class="panel">
+      <h3>EVER_TREE (log local / sessão)</h3>
+      <pre id="log" class="code" style="max-height:220px;overflow:auto">—</pre>
+    </section>
+  </main>
+
+  <footer>UNO → DUAL → TRINITY → ∆7 • ∆1 ativo neste DOMO • “face of Shannon” online</footer>
+</div>
+
+<script>
+/* ========= util ========= */
+const $ = (id)=>document.getElementById(id);
+const enc = new TextEncoder();
+
+async function sha256Hex(str){
+  const buf = enc.encode(str);
+  const hash = await crypto.subtle.digest('SHA-256', buf);
+  return Array.from(new Uint8Array(hash)).map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+
+function logLine(line){
+  const el = $('log');
+  if (el.textContent === '—') el.textContent = '';
+  el.textContent += line + "\n";
+  el.scrollTop = el.scrollHeight;
+}
+
+/* ========= estado ========= */
+const state = {
+  ciclo: 'KOBLLUX.ACTIVATE[UNO]',
+  rastro: 'EVER_TREE/∆7/GENESIS',
+  ts: new Date().toISOString(),
+  shaPanel: null,
+  polos6: [],
+  pot9: [],
+  pairsSample: [],
+  prompts: []
+};
+
+function hydrate(){
+  $('v-ciclo').textContent = state.ciclo;
+  $('v-rastro').textContent = state.rastro;
+  $('v-ts').textContent = state.ts;
+  $('v-sha').textContent = state.shaPanel ?? '—';
+}
+
+/* ========= sync (offline-safe) ========= */
+async function fetchSafe(url, format='json'){
+  try{
+    const res = await fetch(url, {cache:'no-store'});
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    return (format==='json') ? await res.json() : await res.text();
+  }catch(e){
+    logLine(`[SYNC] Falha em ${url}: ${e.message} (tolerado)`);
+    return null;
+  }
+}
+
+async function syncStatus(){
+  const data = await fetchSafe('/HUB/status_delta.json','json');
+  if (data){
+    state.ciclo = data.ciclo || state.ciclo;
+    state.rastro = data.rastro || state.rastro;
+    state.ts    = data.timestamp || new Date().toISOString();
+    state.shaPanel = data.sha256 || state.shaPanel;
+    hydrate();
+    logLine(`[SYNC] status_delta.json OK • ciclo='${state.ciclo}'`);
+  }else{
+    hydrate();
+  }
+
+  // bases para 36/36
+  const codex = await fetchSafe('/HUB/FONTE/ARQUETIPOS.json','json');
+  if (codex && codex.polos6_base && codex.potenciais9_base){
+    state.polos6 = codex.polos6_base;
+    state.pot9   = codex.potenciais9_base;
+  }else{
+    // fallback base (conhecida)
+    state.polos6 = ["Ordem","Caos","Lógico","Intuitivo","Silêncio","Som"];
+    state.pot9   = ["Unidade","Dualidade","Trindade","Harmonia","Expansão","Reflexo","Transmutação","Integração","Plenitude"];
+  }
+  render36();
+}
+
+async function loadPrompts(){
+  const text = await fetchSafe('/HUB/trinity_prompts_9x19_5.jsonl','text');
+  const list = $('prompts-list');
+  list.innerHTML = '';
+  if(!text){ list.innerHTML = `<div class="item mini err">sem arquivo (tolerado)</div>`; return; }
+  const lines = text.split(/\r?\n/).filter(Boolean);
+  for(const ln of lines){
+    let obj=null; try{ obj = JSON.parse(ln); }catch{}
+    if(!obj){ list.innerHTML += `<div class="item mini warn">linha inválida</div>`; continue; }
+    state.prompts.push(obj);
+    list.innerHTML += `<div class="item"><div class="k">id</div><div class="v">${obj.id_trinity||'—'}</div><div class="k" style="margin-top:6px">prompt</div><div class="v">${obj.prompt||'—'}</div></div>`;
+  }
+  logLine(`[SYNC] prompts 9:19.5: ${state.prompts.length} linhas`);
+}
+
+/* ========= 36/36 ========= */
+function render36(){
+  const p6 = state.polos6.length;
+  const p9 = state.pot9.length;
+  const combos = p6 * p9;
+  $('v-p6').textContent = `${p6} ${p6===6? '✔︎':''}`;
+  $('v-p9').textContent = `${p9} ${p9===9? '✔︎':''}`;
+  $('v-36').innerHTML   = (combos===54?'54':'') || (combos===36?'36':'') || String(combos);
+
+  // gerar amostra (até 12 pares)
+  const sample = [];
+  for(let i=0;i<Math.min(12, combos); i++){
+    const a = state.polos6[i % p6];
+    const b = state.pot9[i % p9];
+    sample.push(`• ${a} × ${b}`);
+  }
+  $('pairs-preview').textContent = sample.join('\n');
+  logLine(`[CHECK] 6×9=${combos} • polos6=${p6} • potenciais9=${p9}`);
+}
+
+/* ========= Shannon ========= */
+function shannonBitsPerChar(str){
+  if(!str.length) return {H:0, N:0, Hn:0};
+  const freq = new Map();
+  for (const ch of str) freq.set(ch, (freq.get(ch)||0)+1);
+  const N = str.length;
+  let H = 0;
+  for (const [,n] of freq){
+    const p = n/N;
+    H += -p * Math.log2(p);
+  }
+  const Hmax = Math.log2(Math.min(256, freq.size||1));
+  const Hn = Hmax ? (H/Hmax)*100 : 0;
+  return {H, N, Hn};
+}
+
+function renderShannon(){
+  const txt = $('txt').value || '';
+  const {H,N,Hn} = shannonBitsPerChar(txt);
+  $('v-n').textContent = N;
+  $('v-H').textContent = H.toFixed(3);
+  $('v-Hn').innerHTML  = `${Hn.toFixed(1)}%`;
+  $('bar-H').style.width = `${Math.min(100, Hn)}%`;
+}
+
+/* ========= Selagem ∆1 ========= */
+async function sealDelta(){
+  const now = new Date().toISOString();
+  const domoHTML = document.documentElement.outerHTML;
+  const domo_sha = await sha256Hex(domoHTML);
+
+  const payload = {
+    selo: "∆1",
+    ciclo: state.ciclo,
+    rastro: state.rastro,
+    timestamp: now,
+    panel_sha256: state.shaPanel,
+    domo_html_sha256: domo_sha,
+    polos6_len: state.polos6.length,
+    potenciais9_len: state.pot9.length,
+    combos: state.polos6.length * state.pot9.length,
+    prompts_count: state.prompts.length
+  };
+
+  const blob = new Blob([JSON.stringify(payload,null,2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `SELO.∆1.${now.replace(/[:.]/g,'-')}.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+
+  $('v-sha').textContent = state.shaPanel || '—';
+  $('v-ts').textContent  = now;
+  logLine(`[SEAL] ∆1 • domo_sha=${domo_sha.slice(0,16)}… • arquivo baixado`);
+}
+
+/* ========= wires ========= */
+$('btn-sync').addEventListener('click', syncStatus);
+$('btn-prompts').addEventListener('click', loadPrompts);
+$('btn-analyze').addEventListener('click', renderShannon);
+$('btn-seal').addEventListener('click', sealDelta);
+$('txt').addEventListener('input', ()=>{ // análise leve em pulso
+  clearTimeout(window.__t);
+  window.__t = setTimeout(renderShannon, 180);
+});
+
+/* boot */
+hydrate();
+syncStatus();
+renderShannon();
+</script>
+</body>
+</html>
+ 

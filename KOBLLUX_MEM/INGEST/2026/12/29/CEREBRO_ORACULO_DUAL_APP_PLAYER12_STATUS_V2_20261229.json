@@ -1,0 +1,21 @@
+{
+  "schema": "KOBLLUX.CEREBRO_ORACULO.STATUS.v2",
+  "created_at": "2026-12-29",
+  "source_html": "Dual-App-Player12-Plus-CardPills-369-D7.html",
+  "source_bytes": 586980,
+  "source_md5": "c79eb077e0b537f3225ce90efee0de71",
+  "source_sha256": "b00e0a131053903dbbd78cca3f05e55a21e70646f63db1de9bbcbb666f6c970e",
+  "bridge_path": "integrations/CEREBRO_ORACULO/2026/12/29/cerebro-oraculo-memory-bridge.v2.js",
+  "repository_map_path": "integrations/CEREBRO_ORACULO/2026/12/29/REPOSITORIOS_MEMORIA_20261229_v2.json",
+  "original_upload": "PENDING_EXACT_SOURCE_COMMIT",
+  "integrated_derivative": "PENDING",
+  "public_memory_sources": 11,
+  "private_repositories": [
+    "truetruextrue/INFODOSE",
+    "truetruextrue/Kobllux-core",
+    "truetruextrue/VERDADE-INTEGRAR-"
+  ],
+  "node_runtime": "NOT_TESTED",
+  "drive": "NOT_CONNECTED",
+  "append_only": true
+}

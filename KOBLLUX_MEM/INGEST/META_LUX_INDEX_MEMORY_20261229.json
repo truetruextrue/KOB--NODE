@@ -1,0 +1,54 @@
+{
+  "schema": "KOBLLUX.HYBRID_MEMORY_EVENT.v1",
+  "event_id": "META_LUX_INDEX_MEMORY_20261229",
+  "created_at": "2026-12-29",
+  "title": "Memória híbrida do index KOBLLUX v3 — GitHub/Drive independente do Termux",
+  "law": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "pipeline": [
+    "0x03_DETECTAR",
+    "0x06_INTEGRAR",
+    "0x09_EXPANDIR",
+    "0x07_SELAR"
+  ],
+  "source": {
+    "filename": "kobllux_v3_1798514510969.html",
+    "bytes": 177194,
+    "md5": "29232a7493df9b3145ba3d9bfb5c16ca",
+    "original_preserved": true
+  },
+  "github": {
+    "repository": "truetruextrue/KOB--NODE",
+    "branch": "kobllux-refract-mymind",
+    "connected_index": "public/kobllux_v3_1798514510969_METALUX_NODE.html",
+    "bridge": "integrations/METALUX_NODE/2026/12/29/kobllux-node-metlux-bridge.v1.js",
+    "manifest": "integrations/METALUX_NODE/2026/12/29/KOBLLUX_V3_INDEX_CONNECTED_20261229.json",
+    "memory_event": "KOBLLUX_MEM/INGEST/META_LUX_INDEX_MEMORY_20261229.json",
+    "status": "ready_for_remote_memory_use"
+  },
+  "memory_model": {
+    "local": "browser localStorage and queued events when configured",
+    "github": "append-only versioned source-of-truth records",
+    "google_drive": "replication target; not written in this session",
+    "async_sync": "GitHub and Drive replication do not depend on Termux runtime",
+    "termux_dependency": "only required for local NODE.FIELDS HTTP endpoints at 127.0.0.1:3697"
+  },
+  "google_drive": {
+    "status": "BLOCKED_BY_ADMIN",
+    "connector": "DISABLED_BY_ADMIN / NOT_AVAILABLE",
+    "action": "no file created, uploaded, or updated",
+    "retry_condition": "administrator enables Google Drive connector"
+  },
+  "termux": {
+    "status": "NOT_REQUIRED_FOR_GITHUB_OR_DRIVE_MEMORY_REPLICATION",
+    "runtime_status": "not verified",
+    "endpoints_pending": [
+      "http://127.0.0.1:3697/health",
+      "http://127.0.0.1:3697/phi"
+    ]
+  },
+  "preservation": {
+    "mode": "append-only",
+    "overwrite_originals": false,
+    "delete_or_move_sources": false
+  }
+}

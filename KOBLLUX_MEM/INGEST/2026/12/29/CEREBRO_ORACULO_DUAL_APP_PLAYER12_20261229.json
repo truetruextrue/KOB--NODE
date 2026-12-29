@@ -1,0 +1,76 @@
+{
+  "schema": "KOBLLUX.CEREBRO_ORACULO_MEMORY.v1",
+  "event_id": "CEREBRO_ORACULO_DUAL_APP_PLAYER12_20261229",
+  "created_at": "2026-12-29",
+  "title": "Cérebro-Oráculo — integração documental do Dual-App-Player12-Plus-CardPills-369-D7",
+  "law": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "pipeline": [
+    "0x03_DETECTAR",
+    "CORRELACIONAR",
+    "0x06_INTEGRAR",
+    "CORRELACIONAR",
+    "0x09_EXPANDIR",
+    "CORRELACIONAR",
+    "0x07_SELAR"
+  ],
+  "source_file": {
+    "filename": "Dual-App-Player12-Plus-CardPills-369-D7.html",
+    "bytes": 586980,
+    "md5": "c79eb077e0b537f3225ce90efee0de71",
+    "sha256": "b00e0a131053903dbbd78cca3f05e55a21e70646f63db1de9bbcbb666f6c970e",
+    "upload_status": "PENDING_BINARY_SAFE_TRANSFER",
+    "original_preserved": true
+  },
+  "inspection": {
+    "lines": 6874,
+    "localStorage_occurrences": 55,
+    "indexedDB_occurrences": 9,
+    "memory_occurrences": 41,
+    "metaLux_occurrences": 111,
+    "rhea_occurrences": 2,
+    "aion_occurrences": 19,
+    "myrmide_occurrences": 0,
+    "node_fields_occurrences": 0,
+    "health_endpoint_occurrences": 0,
+    "phi_endpoint_occurrences": 0,
+    "interpretation": "HTML já possui armazenamento local e IndexedDB, e referências MetaLux/Aion/Rhea. Não contém integração explícita validada com MYRMIDE ou NODE.FIELDS /health e /phi."
+  },
+  "memory_sources": {
+    "primary_repository": "truetruextrue/JESUS_VERB-",
+    "memory_api": "kobllux_memory.py",
+    "canonical_log": "_index/memory.jsonl",
+    "bridge": "kobllux_myrmide_bridge.py",
+    "related_modules": [
+      "kobllux_roda_viva.py",
+      "kobllux_auto_session.py",
+      "kobllux_vocabulario.py",
+      "kobllux_delta3_analyzer.py",
+      "kobllux_n8n_bridge.py",
+      "kobllux_dna.js"
+    ],
+    "secondary_repository": "truetruextrue/KOB--NODE",
+    "branch": "kobllux-refract-mymind",
+    "prior_memory": "KOBLLUX_MEM/INGEST/META_LUX_INDEX_MEMORY_20261229.json",
+    "note": "Search results identify repository paths and excerpts; a complete cross-repository file-by-file import and runtime sync have not yet been executed."
+  },
+  "architecture": {
+    "browser_local": "localStorage + IndexedDB already present in source",
+    "github_memory": "append-only source and event records",
+    "google_drive": "not available through a live Drive connector in this session",
+    "termux": "optional local runtime; not required for remote GitHub memory records",
+    "async_sync": "requires a deployed authenticated sync service or GitHub Actions workflow; not established by this documentation record"
+  },
+  "preservation": {
+    "mode": "append-only",
+    "overwrite_originals": false,
+    "delete_or_move_sources": false
+  },
+  "status": {
+    "local_file_integrity": "verified",
+    "github_memory_manifest": "to_commit",
+    "html_upload": "pending",
+    "cross_repo_import": "partial_discovery_only",
+    "drive_replication": "blocked_no_live_connector",
+    "node_runtime": "not tested"
+  }
+}

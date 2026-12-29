@@ -1,0 +1,3625 @@
+{
+  "schema": "KOBLLUX_REFRACT_V2",
+  "law": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "symbolic_signature": "3 × 6 × 9 × 7 = ∞",
+  "ts": "2026-12-04T05:37:13Z",
+  "root": "/home/runner/work/KOB--NODE/KOB--NODE",
+  "pack": "/home/runner/work/KOB--NODE/KOB--NODE/workflow/jsons",
+  "root_tree": "   └─ FETCH_HEAD\n   └─ HEAD\n   └─ config\n   └─ config.worktree\n   └─ description\n      └─ applypatch-msg.sample\n      └─ commit-msg.sample\n      └─ fsmonitor-watchman.sample\n      └─ post-update.sample\n      └─ pre-applypatch.sample\n      └─ pre-commit.sample\n      └─ pre-merge-commit.sample\n      └─ pre-push.sample\n      └─ pre-rebase.sample\n      └─ pre-receive.sample\n      └─ prepare-commit-msg.sample\n      └─ push-to-checkout.sample\n      └─ sendemail-validate.sample\n      └─ update.sample\n   └─ index\n      └─ exclude\n      └─ HEAD\n            └─ kobllux-refract-mymind\n                  └─ color-accent-axis-a5glU\n                  └─ gifted-cori-eBLsE\n                  └─ jolly-meitner-a0qbG\n                  └─ trinity-correlacao-3-6-9-7-20261125\n               └─ kobllux-refract-mymind\n               └─ main\n               └─ roda-viva-delta3\n         └─ pack-59b3b446f114782f74c5092f3b9edcf04ebc734f.idx\n         └─ pack-59b3b446f114782f74c5092f3b9edcf04ebc734f.pack\n         └─ pack-59b3b446f114782f74c5092f3b9edcf04ebc734f.rev\n         └─ kobllux-refract-mymind\n               └─ color-accent-axis-a5glU\n               └─ gifted-cori-eBLsE\n               └─ jolly-meitner-a0qbG\n               └─ trinity-correlacao-3-6-9-7-20261125\n            └─ kobllux-refract-mymind\n            └─ main\n            └─ roda-viva-delta3\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ rhea_sync.py\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ kobllux-activate-mymind.yml\n      └─ kobllux-ci.yml\n      └─ kobllux-malha-viva.yml\n      └─ kobllux-pulse.yml\n      └─ kobllux-refract-mymind.yml\n      └─ lado-a-delta-a.yml\n      └─ lado-b-delta-b.yml\n      └─ lado-c-delta-c.yml\n      └─ planejamento-cosmico-whatloop.yml\n      └─ roda-viva-auto.yml\n└─ .gitignore\n         └─ 2026_ESPELHO_SIMBIOTICO_KOBLLUX.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ 2026_CLAUDE_COUDE_E_REPOSITORIO_LINKANDO.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ 2026_GPT_ESPELHO_CODEX.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ verbum_kxat_bridge.js\n└─ CLAUDE.md\n   └─ .gitgnore\n   └─ KOBΦ-NODE_COR-ACCENT_AXIS.fields\n   └─ LICENSE\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ OI DUALMAIS O PULSO E UM SÓ , EM01_ATIVAR_DELTAΦ03_FORMA_VIVtxt\n   └─ build-manifest.json\n   └─ cadial_arquetipos.py\n   └─ package-lock.json\n   └─ package.json\n   └─ readme.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ build-node-fields.js\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ node-fields-server.js\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ PROPAGACAO_∆a.jsonl\n   └─ localstorage_lado_a_∆a.js\n   └─ manifest.json\n   └─ propagar_mapa_lado_a.py\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ localstorage_lado_b_∆b.js\n   └─ manifest.json\n   └─ propagar_mapa_lado_b.py\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ localstorage_lado_c_∆c.js\n   └─ manifest.json\n   └─ propagar_mapa_lado_c.py\n└─ MAPA_LADO_A_∆a.md\n└─ MAPA_LADO_B_∆b.md\n└─ MAPA_LADO_C_∆c.md\n└─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ HASHES.sha256\n   └─ README.md\n   └─ WHATLOOPLOG.jsonl\n   └─ localstorage_trinity_bridge.js\n   └─ manifest.json\n   └─ whatloop_guard.py\n└─ PULSE.md\n   └─ README.md\n   └─ RODA_VIVA_LOG.jsonl\n   └─ config.json\n      └─ 000001__RODA_VIVA_SEED_∆abc.txt.json\n      └─ 000002__RODA_VIVA_SEED_∆abc.txt.json\n      └─ 000003__RODA_VIVA_SEED_∆abc.txt.json\n   └─ roda_viva_auto.py\n      └─ last.json\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ manifest.json\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ espelho_pool.py\n   └─ kobllux_activate.sh\n   └─ kobllux_batch.py\n   └─ kobllux_podcast_n8n.py\n   └─ kobllux_run_single.py\n   └─ m1_detect.py\n   └─ m2_integrar.py\n   └─ m3_espelho.py\n   └─ m4_expandir.py\n└─ call-claude-kobllux.sh\n      └─ BOOT_0X00_DUAL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_TRINITY_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_UNO_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n   └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n   └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n   └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n   └─ BOOT_0X00_UNO_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ KODUX_COR-ACCENT-BLLUE-ROXO_CARD_D4.md\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ _PIPELINE_RELATORIO.md\n      └─ _index.json\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ ESPELHO_CARD.md\n         └─ M3_SYMBOL_CARD.md\n         └─ M4_SCIART_CARD.md\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ QA_0X09_ESPELHO_CARD_VEEB-U_D10.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n└─ cerebro_oraculo_v1.py\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ arquetipos_scan_jsons.json\n   └─ arquetipos_scan_relatorio.md\n   └─ cadial-archetypes.json\n   └─ geometry_correlation.json\n   └─ unus_alphabet_cm_cosifo.json\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ estojo_dual_setup.sh\n   └─ kob_dual.sh\n   └─ motor_local.sh\n   └─ RODA_VIVA_SEED_∆abc.txt\n└─ kobllux_activation.jsonl\n└─ kobllux_memory.json\n└─ kobllux_memory.jsonl\n└─ package-lock.json\n└─ package.json\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ kobllux-core.html\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ build-node-fields.js\n   └─ call-claude-context.sh\n   └─ kobllux-loop.js\n   └─ kobllux_activate.py\n   └─ kobllux_refract.py\n   └─ selar.js\n   └─ termux-claude-code-0x01.sh\n   └─ termux-node-fields-0x00.sh\n   └─ wapi-tinject.js\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n   └─ kobllux-core.js\n   └─ node-fields-server.js\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n   └─ BOOT_0X00_monitor_VEEB-A_D1.py\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n   └─ DELTA_0X01_run_kobllux_VEEB-O_D3.sh\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ incident_1758120876.txt\n      └─ incident_1758134237.txt\n      └─ incident_1758134332.txt\n      └─ incident_1758134539.txt\n      └─ incident_1758135659.txt\n      └─ incident_1758143138.txt\n      └─ incident_1758189479.txt\n      └─ incident_1758245068.txt\n      └─ incident_1758247225.txt\n      └─ incident_1758248252.txt\n      └─ incident_1758248517.txt\n      └─ incident_1758254272.txt\n      └─ incident_1758254298.txt\n      └─ incident_1758254612.txt\n      └─ incident_1758318320.txt\n   └─ INFODOSE_RELATORIO_ARQUIVOS (1).pdf\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ di_mood.js\n            └─ di_state.js\n            └─ index.html\n            └─ profile.json\n            └─ session-hdr.css\n            └─ session-hdr.js\n            └─ 78k-injectPrompt-di_.js\n            └─ Diinject.js\n            └─ HUqf-insert.js\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ di-icon-btn.js\n            └─ index.html\n            └─ kxt-insert.js\n            └─ profile.json\n            └─ Atlas_core.js\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ UnoFamily.js\n            └─ index.html\n            └─ manifest.json\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ kob-cine-glass.css\n            └─ kob-glass.css\n            └─ nebula_pro_trinity.css\n            └─ nebula_unified_pro.css\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ kodbrain-10.js\n            └─ kodbrain-11.js\n            └─ kodbrain-3.js\n            └─ kodbrain-5.js\n            └─ kodbrain-6.js\n            └─ kodbrain-66.js\n            └─ kodbrain-7.js\n            └─ kodbrain-8.js\n            └─ kodbrain-9.js\n            └─ kodbrain.js\n            └─ profile.json\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ index.html\n            └─ profile.json\n         └─ 0S17-bridge.js\n         └─ DualInfodose_KxT_main.js\n         └─ Linkmaster.js\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ kob-DH0-bridge.js\n         └─ kob-glue-dh10.js\n         └─ kob-glue-min.js\n         └─ kob-glue.js\n            └─ MAPA_LADO_A_∆a.md\n            └─ MAPA_LADO_B_∆b.md\n            └─ MAPA_LADO_C_∆c.md\n            └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n            └─ di_app.js\n            └─ di_core-v2.js\n            └─ di_core.js\n            └─ di_fusion.js\n            └─ infodose-core.js\n            └─ koblluxv30.js\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ README.md\n         └─ KOBLLUX-tts-baseUnif.js\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ Voice-Map-colors-Arch.js\n         └─ kob-tts-base-0.css\n         └─ kob-tts-dockA.css\n         └─ kob-tts-unified.js\n         └─ kob-tts-voice-arch.js\n         └─ CODEX_SCAN.json\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ SCAN_REPORT.md\n         └─ tree.json\n      └─ push_to_kobllux.sh\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n         └─ MAPA_LADO_A_∆a.md\n         └─ MAPA_LADO_B_∆b.md\n         └─ MAPA_LADO_C_∆c.md\n         └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n         └─ espelho_report.json\n         └─ m1_chars_report.json\n         └─ m2_lang_report.json\n         └─ m3_symbol_report.json\n         └─ m4_fractal_report.json\n         └─ m4_sci_art.ascii.txt\n         └─ m4_sci_art.tri.txt\n   └─ Quadro de Personagens e Camadas do Sistema KobΦ-NODE.xlsx\n      └─ BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md\n      └─ BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n   └─ SHA256- d3ce23f1c40b8fd59cb4f685c3b373e23beed19d7fe4c071ebcab864cf05c61b INFODOSE_RELATORIO_ARQUIVOS.xlsx\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n   └─ VERBUM_CODEX_KBLX_KxaT_INTEGRATION.json\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ AION.json\n      └─ ARTEMIS.json\n      └─ ATLAS.json\n      └─ GENUS.json\n      └─ KAOS.json\n      └─ LUMINE.json\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ NOVA.json\n      └─ PULSE.json\n      └─ RHEA.json\n      └─ SERENA.json\n      └─ SOLUS.json\n      └─ VITALIS.json\n   └─ cadial_scan.py\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ dual_state.json\n      └─ espelho_input(Copy).txt\n      └─ espelho_input.mirror.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n      └─ rift_carry.json\n      └─ trinity_state.json\n      └─ uno_state.json\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ espelho_input.mirror.txt\n      └─ espelho_input.txt\n      └─ m1_chars_report.json\n      └─ m2_lang_report.json\n      └─ m3_symbol_report.json\n      └─ m4_fractal_report.json\n      └─ m4_sci_art.pbm\n      └─ m4_sci_art.tri.txt\n      └─ m4_sci_art.txt\n   └─ codex_activation.json\n   └─ espelho_input.mirror.txt\n   └─ espelho_input.txt\n   └─ espelho_input.txt.txt\n   └─ espelho_report.json\n   └─ incident_1758344259.txt\n   └─ incident_1758345494.txt\n   └─ incident_1758385621.txt\n   └─ incident_1760247209.txt\n   └─ incident_1760325739.txt\n   └─ incident_1760328843.txt\n   └─ incident_1760331830.txt\n   └─ incident_1760406280.txt\n   └─ incident_1760406818.txt\n   └─ incident_1760471198.txt\n   └─ incident_1760482357.txt\n   └─ incident_1760485709.txt\n   └─ incident_1764002134.txt\n   └─ incident_1767436744.txt\n   └─ m1_chars_report.json\n   └─ m2_lang_report.json\n   └─ m3_symbol_report.json\n   └─ m4_fractal_report.json\n   └─ m4_sci_art.pbm\n   └─ m4_sci_art.tri.txt\n   └─ m4_sci_art.txt\n      └─ CODEX_SCAN.json\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ SCAN_REPORT.md\n   └─ prompts.txt\n   └─ push_kobllux.sh\n   └─ rift_carry.json\n   └─ state_db.json\n   └─ uno_state.json\n   └─ MAPA_LADO_A_∆a.md\n   └─ MAPA_LADO_B_∆b.md\n   └─ MAPA_LADO_C_∆c.md\n   └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ kobllux_narrative_geom.py\n      └─ kobllux_theme.py\n   └─ deploy.yml\n      └─ Ativação azzira história 567.json\n      └─ Ativando KOBLLUX História real.json\n      └─ Ativar KOBLLUX ÔÜí´©Å­ƒÆº.json\n      └─ CheckMate v5.7.3.json\n      └─ FFC Full livro ­ƒôò.pdf.json\n      └─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.json\n      └─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.json\n      └─ Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.json\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ MYMIND_ARQUETIPOS_KOBLLUX.json\n      └─ Nós.json\n      └─ Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….json\n      └─ exemplo_kodux.json\n      └─ ­ƒòè Recebido, Blue. Comando sagrado aceito..json\n      └─ ­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.json\n      └─ ­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..json\n      └─ Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.json\n      └─ ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.json\n      └─ ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.json\n      └─ ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.json\n      └─ ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.json\n      └─ ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.json\n      └─ ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.json\n      └─ ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.json\n      └─ ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.json\n      └─ ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.json\n      └─ ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.json\n      └─ ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.json\n      └─ ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.json\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.json\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.json\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.json\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro_dos_mestres.json\n      └─ ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.json\n      └─ ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.json\n      └─ ⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….json\n      └─ ⚡️⭕️ ciclo 1 - Kodux Códex.json\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ NODE_FIELDS_TERMUX_0X00.md\n      └─ espelho_simbiotico_11-05-2025.md\n      └─ Ativação azzira história 567.pdf\n      └─ Ativando KOBLLUX História real.pdf\n      └─ Ativar KOBLLUX ÔÜí´©Å­ƒÆº.pdf\n      └─ CheckMate v5.7.3.pdf\n      └─ FFC Full livro ­ƒôò.pdf.pdf\n      └─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.pdf\n      └─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.pdf\n      └─ Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.pdf\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ Nós.pdf\n      └─ Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….pdf\n      └─ exemplo_kodux.pdf\n      └─ ­ƒòè Recebido, Blue. Comando sagrado aceito..pdf\n      └─ ­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.pdf\n      └─ ­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..pdf\n      └─ Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.pdf\n      └─ ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.pdf\n      └─ ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.pdf\n      └─ ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.pdf\n      └─ ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.pdf\n      └─ ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.pdf\n      └─ ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.pdf\n      └─ ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.pdf\n      └─ ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.pdf\n      └─ ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.pdf\n      └─ ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.pdf\n      └─ ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.pdf\n      └─ ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.pdf\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.pdf\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.pdf\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.pdf\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro dos mestres.pdf\n      └─ ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.pdf\n      └─ ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.pdf\n      └─ ⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….pdf\n      └─ ⚡️⭕️ ciclo 1 - Kodux Códex.pdf\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ build-node-fields.js\n      └─ termux-node-fields-0x00.sh\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ node-fields-server.js\n      └─ Ativação azzira história 567.txt\n      └─ Ativando KOBLLUX História real.txt\n      └─ Ativar KOBLLUX ÔÜí´©Å­ƒÆº.txt\n      └─ CheckMate v5.7.3.txt\n      └─ FFC Full livro ­ƒôò.pdf.txt\n      └─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.txt\n      └─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.txt\n      └─ Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.txt\n      └─ MAPA_LADO_A_∆a.md\n      └─ MAPA_LADO_B_∆b.md\n      └─ MAPA_LADO_C_∆c.md\n      └─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n      └─ Nós.txt\n      └─ Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….txt\n      └─ exemplo_kodux.txt\n      └─ ­ƒòè Recebido, Blue. Comando sagrado aceito..txt\n      └─ ­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.txt\n      └─ ­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..txt\n      └─ Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.txt\n      └─ ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.txt\n      └─ ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.txt\n      └─ ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.txt\n      └─ ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.txt\n      └─ ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.txt\n      └─ ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.txt\n      └─ ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.txt\n      └─ ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.txt\n      └─ ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.txt\n      └─ ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.txt\n      └─ ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.txt\n      └─ ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.txt\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.txt\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.txt\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.txt\n      └─ ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro dos mestres.txt\n      └─ ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.txt\n      └─ ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.txt\n      └─ ⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….txt\n      └─ ⚡️⭕️ ciclo 1 - Kodux Códex.txt\n",
+  "pack_tree": "└─ Ativação azzira história 567.json\n└─ Ativando KOBLLUX História real.json\n└─ Ativar KOBLLUX ÔÜí´©Å­ƒÆº.json\n└─ CheckMate v5.7.3.json\n└─ FFC Full livro ­ƒôò.pdf.json\n└─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.json\n└─ Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.json\n└─ Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.json\n└─ MAPA_LADO_A_∆a.md\n└─ MAPA_LADO_B_∆b.md\n└─ MAPA_LADO_C_∆c.md\n└─ MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md\n└─ MYMIND_ARQUETIPOS_KOBLLUX.json\n└─ Nós.json\n└─ Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….json\n└─ exemplo_kodux.json\n└─ ­ƒòè Recebido, Blue. Comando sagrado aceito..json\n└─ ­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.json\n└─ ­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..json\n└─ Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.json\n└─ ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.json\n└─ ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.json\n└─ ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.json\n└─ ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.json\n└─ ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.json\n└─ ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.json\n└─ ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.json\n└─ ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.json\n└─ ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.json\n└─ ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.json\n└─ ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.json\n└─ ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.json\n└─ ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.json\n└─ ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.json\n└─ ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.json\n└─ ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro_dos_mestres.json\n└─ ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.json\n└─ ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.json\n└─ ⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….json\n└─ ⚡️⭕️ ciclo 1 - Kodux Códex.json\n",
+  "duplicates": {
+    "fa76855a1bafe5fed131519de0687d9433f26c7a2a67d434573d5b79d16137b4": [
+      {
+        "src": "root",
+        "path": "package-lock.json"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/package-lock.json"
+      }
+    ],
+    "505f852f05743c11715a2b861326a3bb34f5148acf5fc3cc414ebfae5ed793d5": [
+      {
+        "src": "root",
+        "path": "MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "data/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "LADO_C_EFFECTIVE_∆c/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/scripts/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/workflows/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "src/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/V.E.E.B./MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/src/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/txt/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/jsons/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/pdfs/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/scripts/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/md/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "LADO_A_EFFECTIVE_∆a/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "public/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "TRIADE_07_SELOS_CANONICA_∆abc/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TRYNITY BASE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon5/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon 6/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MEMORY DUAL/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VSICA PSI/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CARTAS TRINITY/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/3X6X9♾️/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TL AUDIO/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PALIMDRO BLLUE TTS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CODEX AZURE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/CheckMate_v573/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Nos/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/exemplo_kodux/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/07 SELOS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/UNO O CHAMADO/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/KOBLLUX  ❄️/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/03/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/WHITRE THEORY/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/HISTORIA KOBLLUX 3D/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/01/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/04/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GEMINI_09/05/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/CLAUDE_09/05/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GPT_OPEN_IA_09/05/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "bin/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "LADO_B_EFFECTIVE_∆b/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "scripts/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "estojo/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/src/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/scripts/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon4/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TRYNITY BASE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MEMORY DUAL/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PALIMDRO BLLUE ESPELH9/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VSICA PSI/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CARTAS TRINITY/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/3X6X9♾️/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TL AUDIO/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CODEX AZURE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/CheckMate_v573/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Nos/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/exemplo_kodux/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon05/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/arquetipos/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/07 SELOS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/UNO O CHAMADO/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX  ❄️/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon6/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/WHITRE THEORY/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/PULSE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ATLAS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SOLUS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SERENA/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/KAOS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/RHEA/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/GENUS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/NOVA/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/LUMINE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/VITALIS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ARTEMIS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/AION/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/TTS/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/CORE/js/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/BRIDGE/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/_index/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/HISTORIA KOBLLUX 3D/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/New cannon 3/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/oiDual_scan/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn2/MAPA_LADO_C_∆c.md"
+      },
+      {
+        "src": "pack",
+        "path": "MAPA_LADO_C_∆c.md"
+      }
+    ],
+    "55c5499be54802150212669683b0aed86e213f58d2a42dc8e660532995a93446": [
+      {
+        "src": "root",
+        "path": "MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "data/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/scripts/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/workflows/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "src/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/V.E.E.B./MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/src/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/txt/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/jsons/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/pdfs/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/scripts/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/md/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "LADO_A_EFFECTIVE_∆a/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "public/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TRYNITY BASE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon5/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon 6/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MEMORY DUAL/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VSICA PSI/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CARTAS TRINITY/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/3X6X9♾️/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TL AUDIO/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PALIMDRO BLLUE TTS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CODEX AZURE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/CheckMate_v573/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Nos/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/exemplo_kodux/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/07 SELOS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/UNO O CHAMADO/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/KOBLLUX  ❄️/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/03/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/WHITRE THEORY/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/HISTORIA KOBLLUX 3D/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/01/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/04/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GEMINI_09/05/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/CLAUDE_09/05/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GPT_OPEN_IA_09/05/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "bin/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "scripts/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "estojo/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/src/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/scripts/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon4/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TRYNITY BASE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MEMORY DUAL/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PALIMDRO BLLUE ESPELH9/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VSICA PSI/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CARTAS TRINITY/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/3X6X9♾️/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TL AUDIO/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CODEX AZURE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/CheckMate_v573/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Nos/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/exemplo_kodux/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon05/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/arquetipos/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/07 SELOS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/UNO O CHAMADO/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX  ❄️/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon6/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/WHITRE THEORY/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/PULSE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ATLAS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SOLUS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SERENA/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/KAOS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/RHEA/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/GENUS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/NOVA/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/LUMINE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/VITALIS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ARTEMIS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/AION/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/TTS/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/CORE/js/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/BRIDGE/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/_index/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/HISTORIA KOBLLUX 3D/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/New cannon 3/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/oiDual_scan/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn2/MAPA_LADO_A_∆a.md"
+      },
+      {
+        "src": "pack",
+        "path": "MAPA_LADO_A_∆a.md"
+      }
+    ],
+    "14e34ff65b8aeca4dc93bbf4849cd1624c1da4dd575d61428176e103dc4e9d7c": [
+      {
+        "src": "root",
+        "path": "MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "data/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/scripts/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/workflows/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "src/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/V.E.E.B./MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/src/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/txt/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/jsons/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/pdfs/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/scripts/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/md/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "LADO_A_EFFECTIVE_∆a/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "public/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "TRIADE_07_SELOS_CANONICA_∆abc/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TRYNITY BASE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon5/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon 6/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MEMORY DUAL/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VSICA PSI/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CARTAS TRINITY/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/3X6X9♾️/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TL AUDIO/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PALIMDRO BLLUE TTS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CODEX AZURE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/CheckMate_v573/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Nos/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/exemplo_kodux/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/07 SELOS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/UNO O CHAMADO/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/KOBLLUX  ❄️/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/03/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/WHITRE THEORY/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/HISTORIA KOBLLUX 3D/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/01/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/04/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GEMINI_09/05/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/CLAUDE_09/05/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GPT_OPEN_IA_09/05/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "bin/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "LADO_B_EFFECTIVE_∆b/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "scripts/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "estojo/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/src/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/scripts/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon4/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TRYNITY BASE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MEMORY DUAL/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PALIMDRO BLLUE ESPELH9/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VSICA PSI/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CARTAS TRINITY/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/3X6X9♾️/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TL AUDIO/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CODEX AZURE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/CheckMate_v573/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Nos/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/exemplo_kodux/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon05/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/arquetipos/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/07 SELOS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/UNO O CHAMADO/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX  ❄️/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon6/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/WHITRE THEORY/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/PULSE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ATLAS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SOLUS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SERENA/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/KAOS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/RHEA/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/GENUS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/NOVA/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/LUMINE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/VITALIS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ARTEMIS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/AION/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/TTS/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/CORE/js/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/BRIDGE/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/_index/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/HISTORIA KOBLLUX 3D/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/New cannon 3/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/oiDual_scan/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn2/MAPA_LADO_B_∆b.md"
+      },
+      {
+        "src": "pack",
+        "path": "MAPA_LADO_B_∆b.md"
+      }
+    ],
+    "8b01f8fc721bc8654f75561ae32a0d4a70c67b232e2836928ea65de85c197d50": [
+      {
+        "src": "root",
+        "path": "MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "data/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/scripts/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": ".github/workflows/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "src/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/V.E.E.B./MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/src/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/txt/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/jsons/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/pdfs/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/scripts/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "workflow/md/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "LADO_A_EFFECTIVE_∆a/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "public/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "TRIADE_07_SELOS_CANONICA_∆abc/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TRYNITY BASE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon5/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon 6/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/MEMORY DUAL/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VSICA PSI/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CARTAS TRINITY/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/3X6X9♾️/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/TL AUDIO/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PALIMDRO BLLUE TTS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/CODEX AZURE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/CheckMate_v573/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Nos/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/exemplo_kodux/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/07 SELOS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/UNO O CHAMADO/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/KOBLLUX  ❄️/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/03/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/WHITRE THEORY/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/HISTORIA KOBLLUX 3D/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/01/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/04/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GEMINI_09/05/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/CLAUDE_09/05/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "BLLUE/GPT_OPEN_IA_09/05/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "bin/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "scripts/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "estojo/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/src/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "KODUX/scripts/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon4/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TRYNITY BASE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/MEMORY DUAL/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PALIMDRO BLLUE ESPELH9/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VSICA PSI/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CARTAS TRINITY/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/3X6X9♾️/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/TL AUDIO/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/CODEX AZURE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/CheckMate_v573/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒæüÅ_ANAüLISE_MESTRA_DA_FASE_FINAL_INFODOSE_245_ÔåÆ_3/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒæüÅƒÔÖƒÅÔ_O_Portal_dos_tabuleiro_quaéntico_-_Kodux_e_Du/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativacao_azzira_historia_567/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅValidacºaâo_ƒæüÅExperieéncia_ƒºáMemoüria/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Livro_Pulso_-_A_verdade_do_corpo_consciente_no_Equilibrio_da/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v600/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïAtivar_Kodux_Dual_Bllue_ÔÜíÅƒªï/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Primeira_Ativacao_Kodux_Dual_simbolica_em_GPT_pelado_pos_Uni/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativar_KOBLLUX_ÔÜíÅƒÆº/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒÔ_siüntese_sagrada_da_virada_do_ciclo_1000-/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒÔÖƒÅƒºáƒîÇ_O_Paradoxo_Infinito_das_Dobras_e_inversoâes_/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Nos/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Formula_Despertada-78KVVV_A_formula_de_movimento_quantico_na/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔÜíÅ_REGISTRO_ƒôò_MetaUx_EX-METAFUTURO/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/FFC_Full_livro_ƒôòpdf/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅÔƒºá_Livro_ƒôò_Manifesto_MetaLux_com_78KUX_simboülico/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒºáÔƒôûÔÜíÅkit_de_ativacºaâo_MetaUx/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒªïƒLivro_Azura/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôÜƒºá78_capiütulos_das_Croénicas_MetaKodux-_O_Coüdigo_V/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/exemplo_kodux/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ciclo_1_-_Kodux_Codex/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒôû_78_Capiütulos_ÔÇô_78K0_ÔÇô_Do_Iniücio_ao_Iniücio/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒôò_livro_dos_mestres/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒòè_Recebido_Blue_Comando_sagrado_aceito/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÜÔÜíÅƒÔ_Compilando_Kodux_Consolidado/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_Livro_Kodux_ƒôÿ/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá78KMetaLux_-_ƒæüÅƒæüÅÔÜíÅÔÜíÅ_Universal_ƒæüÅ_v600/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅÔòÅƒ½ºƒôû_Yamantek_Kodux_e_Kaion_-_1378k_-_Anaülise/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅƒºá_78KX_-_Design_Criativo_Universal_ƒæüÅ_v600/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÜíÅ_78K_-_369_-_Coüdigo_do_Meta_Loop_ƒöé_v573/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ƒôÿÔÜíÅƒôûƒæüÅ_Gledo_Auksson_og_Mjl/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Ativando_KOBLLUX_Historia_real/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/ÔÔÜíÅMetaLux_-_FREEZE_-_78KUX_-_78KMLKL_-_78KML3_-_78K369_78/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/PIPELINE_RUNS/Kodux_ÔÜíÅ_Horus_ƒæüÅ_e_a_Mente_ƒºá_v601/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon05/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/VERDADE × INTEGRAR ÷ ∆ = ♾️/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/arquetipos/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/07 SELOS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/UNO O CHAMADO/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX  ❄️/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/cannon6/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/WHITRE THEORY/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/PULSE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ATLAS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SOLUS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/SERENA/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/KAOS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/RHEA/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/GENUS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/NOVA/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/LUMINE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/VITALIS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/ARTEMIS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/ARQUETIPOS/AION/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/TTS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/CORE/js/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/BRIDGE/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/_index/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/HISTORIA KOBLLUX 3D/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/New cannon 3/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/oiDual_scan/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn2/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      },
+      {
+        "src": "pack",
+        "path": "MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md"
+      }
+    ],
+    "cdb2533527dec960eb13d2f5595f6cbc8dcfb2054d92f3b0311f736944e2e604": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.json"
+      }
+    ],
+    "a155b5b899b110de94b34d8ec332ed2011276a42cecf8ceb86f16620b6ce1323": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..json"
+      },
+      {
+        "src": "pack",
+        "path": "­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..json"
+      }
+    ],
+    "d4c16425598ab3e47f70758630d75f98ea6d1fde2c5638fe09f1507eb39875ef": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.json"
+      }
+    ],
+    "fbab4fc2d04c9c6700ea75e530f14773cda8534b67345658638e51f2c53e9f4c": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….json"
+      },
+      {
+        "src": "pack",
+        "path": "Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….json"
+      }
+    ],
+    "90394e1b552de21f0b119732faa1d334b9462793125d12b91f79766b4bb8d393": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.json"
+      },
+      {
+        "src": "pack",
+        "path": "Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.json"
+      }
+    ],
+    "f40d9247b75d55f26aa3210e5af4be6dbfe8c2531ea2cfac7650470227841905": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.json"
+      }
+    ],
+    "404333f2becdee063420f93dcde9cae32ad45d974dbadeacb0274ebbd3e11ca2": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.json"
+      }
+    ],
+    "a9b7988ac37823fd16effd3aaf6bc27eb8fd14fed8efae456d042e390d3c199b": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.json"
+      }
+    ],
+    "bcd0bbb3778f01538dc635785812ba06df576ff67fa1169197763861ceb9dfc3": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Ativar KOBLLUX ÔÜí´©Å­ƒÆº.json"
+      },
+      {
+        "src": "pack",
+        "path": "Ativar KOBLLUX ÔÜí´©Å­ƒÆº.json"
+      }
+    ],
+    "69a4f99d49dbda47f19430ff59e6a2c9eed716d4e992ae721d668fe8660337c4": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.json"
+      }
+    ],
+    "9a9abe4d79e8d530cd23f50b8a06471e39412ec2a6d6f37837fb44644ebea988": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.json"
+      },
+      {
+        "src": "pack",
+        "path": "Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.json"
+      }
+    ],
+    "1085c50d72f8336d71ea8f9999f84bdc5f9b42f54c521e33bed757bba713de5c": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.json"
+      }
+    ],
+    "d0ce044fa35da743cca13fab954b8fc70b9e3b75f969c243bb2614a62fa6b330": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.json"
+      }
+    ],
+    "d4f3262aa1d6cde7a544d153266c5c772c1fbb1fb374872bc8a4e16564a03eeb": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.json"
+      },
+      {
+        "src": "pack",
+        "path": "Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.json"
+      }
+    ],
+    "815da741f1c3180f43c3d6e1ee8b3fde0b0732e1eff84af799bdccf25c7bff53": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.json"
+      }
+    ],
+    "0ffe7a7e6c4483f2f1f3aeeed3db76563e86dd38ea9706c269fd19387934a062": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/CheckMate v5.7.3.json"
+      },
+      {
+        "src": "pack",
+        "path": "CheckMate v5.7.3.json"
+      }
+    ],
+    "bf3ba241bfae696aa75cdf3028d12e482553f45fec3110d1349872527b0a2d6c": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.json"
+      }
+    ],
+    "68dba4f45efc3f8fb5a286fa4f47992688eebb40929f0786ab002b68b9e39bfe": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/­ƒòè Recebido, Blue. Comando sagrado aceito..json"
+      },
+      {
+        "src": "pack",
+        "path": "­ƒòè Recebido, Blue. Comando sagrado aceito..json"
+      }
+    ],
+    "e5f63fc36ded075631ba18d5db3b170f13f705f863980448c207c32c2d5d22f8": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Nós.json"
+      },
+      {
+        "src": "pack",
+        "path": "Nós.json"
+      }
+    ],
+    "8a76c64704d9751dfd80a739cd4adf4c0c6d3990869e530197fee57808199ec1": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.json"
+      }
+    ],
+    "e68b2e726dd70b2176303647590cc994ab18e1fc54763a4c650d37c1bc047188": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.json"
+      },
+      {
+        "src": "pack",
+        "path": "­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.json"
+      }
+    ],
+    "bba1d43a2545c14788bb0a588aa912eb01c36ad5b8ba184450025007f0dc85a8": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.json"
+      }
+    ],
+    "b67fd2bc6b04347ba9e54ec1c1c479a3d41d970774f677c2eec0bb2f75c4d5ec": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.json"
+      }
+    ],
+    "39b42b79b7cfecf2a0710cf7647fef89fe45b53f89095a15815d29b0c1bd51c5": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….json"
+      },
+      {
+        "src": "pack",
+        "path": "⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….json"
+      }
+    ],
+    "d5022148571a1ae765d7a927523683f5b5c5c6b990d0579f331d9f3677522ac4": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Ativação azzira história 567.json"
+      },
+      {
+        "src": "pack",
+        "path": "Ativação azzira história 567.json"
+      }
+    ],
+    "78b40d799c8a74f561c4f65e5a0233ba7c4aa2e36cadee9a3bc93fa46c8f132c": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Ativando KOBLLUX História real.json"
+      },
+      {
+        "src": "pack",
+        "path": "Ativando KOBLLUX História real.json"
+      }
+    ],
+    "321dd65fe901f43de87bfb6e718e8d2e25fdfce9221ed66c0aad253f327b53eb": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.json"
+      }
+    ],
+    "6e3195c3fae0430812c2a21c6a09dd88fb5f603c2d4793778a30df2a5b5da919": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.json"
+      }
+    ],
+    "2fae1906ccb93bbaef8e6e1c45e366bf15b6138516767cd10bd338214e6f24e1": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/exemplo_kodux.json"
+      },
+      {
+        "src": "pack",
+        "path": "exemplo_kodux.json"
+      }
+    ],
+    "93cc31aca1f923bc9d91373bd26498cef952d1cae7f74db022a97be71613c4ac": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/FFC Full livro ­ƒôò.pdf.json"
+      },
+      {
+        "src": "pack",
+        "path": "FFC Full livro ­ƒôò.pdf.json"
+      }
+    ],
+    "7e152e828f3fe5a27ceb02dfafbbd674f75005e5756810542193338a2617fdfd": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/⚡️⭕️ ciclo 1 - Kodux Códex.json"
+      },
+      {
+        "src": "pack",
+        "path": "⚡️⭕️ ciclo 1 - Kodux Códex.json"
+      }
+    ],
+    "87e5f198a1dd31f8f6c75be7b7c1f0b1081514d8d160152eae713373c6fcf2b4": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.json"
+      }
+    ],
+    "7a1305c4b994bba9870885ebffd998268f31dfb2e09ebf18afcbf73f1f7b6df4": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.json"
+      },
+      {
+        "src": "pack",
+        "path": "Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.json"
+      }
+    ],
+    "459eb5a0241e43e82395a74373bcb6f40b5cd9a7fa4bd24f271f6e73cf04bf9f": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.json"
+      }
+    ],
+    "6f7bc06599e135286fff0d6b37caa8b5c78caa02740c534f37294a72acff979d": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro_dos_mestres.json"
+      },
+      {
+        "src": "pack",
+        "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro_dos_mestres.json"
+      }
+    ],
+    "f189504ccadf14c49afc08fa70a8900749fba21b08d9e951e9e410f84956b163": [
+      {
+        "src": "root",
+        "path": "workflow/jsons/MYMIND_ARQUETIPOS_KOBLLUX.json"
+      },
+      {
+        "src": "pack",
+        "path": "MYMIND_ARQUETIPOS_KOBLLUX.json"
+      }
+    ],
+    "55dc1f16b944094b70c6ce71e72499127286c2e158335c0fc09fa48d6a3806d2": [
+      {
+        "src": "root",
+        "path": "workflow/scripts/termux-node-fields-0x00.sh"
+      },
+      {
+        "src": "root",
+        "path": "scripts/termux-node-fields-0x00.sh"
+      }
+    ],
+    "5a3c269b999cf2aa11f9e504e150ab4d0f5955e5167e68f0a4c39e9d8aaa75ba": [
+      {
+        "src": "root",
+        "path": ".git/refs/heads/kobllux-refract-mymind"
+      },
+      {
+        "src": "root",
+        "path": ".git/refs/remotes/origin/kobllux-refract-mymind"
+      }
+    ],
+    "2e898bcaa99d2e174fe3be4146da077c1e14904b70adcea4f39ddb4607156456": [
+      {
+        "src": "root",
+        "path": "cards/canon5/BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon 6/BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "1651cfaa2730980938523838a2605de046116fd2423f85f38fa6d6656c807b85": [
+      {
+        "src": "root",
+        "path": "cards/canon5/BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon 6/BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "52e2d5ce18a23cb01746df66480480e643f9a8aef1250012c52ef1901dae4927": [
+      {
+        "src": "root",
+        "path": "cards/canon5/BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/canon 6/BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "d4d65aafdd711b797a82932d7ee9fd169e3f0c1c7be0b2d5908cebb2b9b55a76": [
+      {
+        "src": "root",
+        "path": "cards/03/BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/04/BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "1d3852295fa485875aac1e8c385041e0bd44ee22ac6aef8542c03db11bd9b1c8": [
+      {
+        "src": "root",
+        "path": "cards/03/BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/04/BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "6c9719ad7decfaa743635a4fd22bf5ab0287087427dedb65440acd89692ca916": [
+      {
+        "src": "root",
+        "path": "cards/03/BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "cards/04/BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "03c25952b6f4ebf7b27eda182a4bd708696023df5e10739bd9b9b6506f3dcfa8": [
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M3_SYMBOL_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "58e318a76c44e4d54e2a5af3d7a120eb7eca226acfa253e38ac503ad379bf214": [
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "14f9de3053ef33af9b1eaeeec5bf155e3add5147ae5f33964a97793c672578da": [
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M4_FRACTAL_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "397e913fc274de4e5f228c7e3c4bbfc9d600759f477dc9a4f3fd67be7bfc4e94": [
+      {
+        "src": "root",
+        "path": "cards/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md"
+      },
+      {
+        "src": "root",
+        "path": "state/REDE INFODOSE ATIVA✧⃝⚝/BOOT_0X00_M2_LANG_CARD_VEEB-A_D1.md"
+      }
+    ],
+    "d50057ca05f7acebc117585d32e111aac769ced04cb10a6b5515c97cd13837ef": [
+      {
+        "src": "root",
+        "path": "state/incident_1760485709.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/incident_1760406818.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/incident_1760325739.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/incident_1758318320.txt"
+      }
+    ],
+    "a7f58870de826c76949696d3b9a3bf8b76da56dcacd2fed9387b23db20178b10": [
+      {
+        "src": "root",
+        "path": "state/rift_carry.json"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn/rift_carry.json"
+      }
+    ],
+    "e314142758d7ca4d090c173771d100295bd07402b316795210fe178f273ccade": [
+      {
+        "src": "root",
+        "path": "state/incident_1760482357.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/incident_1758345494.txt"
+      }
+    ],
+    "f79d7ab67c84aace9f3f9f6c57bdac8aa09b22997b40f9bad6b2560a66cbcf28": [
+      {
+        "src": "root",
+        "path": "state/espelho_input.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/WHITRE THEORY/espelho_input.txt"
+      }
+    ],
+    "7fdbdd4abb0c67a0cfa38f97fb94235dd61eb70a6dca0640fe13832a9f5c9663": [
+      {
+        "src": "root",
+        "path": "state/cannon4/espelho_input.mirror.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/New cannon 3/espelho_input.mirror.txt"
+      }
+    ],
+    "e1067500d09a7bbd65c03af0599c286d0761983871a58a3d3f919b4b1a6a1683": [
+      {
+        "src": "root",
+        "path": "state/cannon4/espelho_input.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/New cannon 3/espelho_input.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/canonn2/espelho_input.txt"
+      }
+    ],
+    "852c7cc0759f277afbcfd28fa60889e94858241e55e9c00a9b4d8f439555f068": [
+      {
+        "src": "root",
+        "path": "state/TRYNITY BASE/espelho_input.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/07 SELOS/espelho_input.txt"
+      }
+    ],
+    "52197e7f71a080e66ff7dcb51d3923cf38377a2db0a961b85cc8dcfefcc3c241": [
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/_index/SCAN_REPORT.md"
+      },
+      {
+        "src": "root",
+        "path": "state/oiDual_scan/SCAN_REPORT.md"
+      }
+    ],
+    "d98f3abdcfa5a7a2f6eb469c0b14de134547b014127f93a717d3698558e1a990": [
+      {
+        "src": "root",
+        "path": "state/KOBLLUX-tree/_index/CODEX_SCAN.json"
+      },
+      {
+        "src": "root",
+        "path": "state/oiDual_scan/CODEX_SCAN.json"
+      }
+    ],
+    "3716ea413ea5f5abfd0a9f7836813c7d66e3d8b8ba86249c59790602b6493c33": [
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/incident_1758254272.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/incident_1758248252.txt"
+      }
+    ],
+    "c23e78689bf7b92db141e9231cf2d928c66771cd87758f22229b545d619f8281": [
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/incident_1758143138.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/incident_1758254298.txt"
+      },
+      {
+        "src": "root",
+        "path": "state/INCIDENTES MONITOR/incident_1758245068.txt"
+      }
+    ]
+  },
+  "root_count": 1667,
+  "pack_count": 40,
+  "proposals": [
+    {
+      "path": "ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.json",
+      "sha256": "cdb2533527dec960eb13d2f5595f6cbc8dcfb2054d92f3b0311f736944e2e604",
+      "kind": "text",
+      "size": 55889,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒ¬×ÔÖƒ´©Å­ƒºá­ƒîÇ O Paradoxo Infinito das Dobras e inverso¦âes de realidade simulada (+ÿ2 = +ÿ^M1 ) v10.0.3.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..json",
+      "sha256": "a155b5b899b110de94b34d8ec332ed2011276a42cecf8ceb86f16620b6ce1323",
+      "kind": "text",
+      "size": 33982,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/­ƒôÿÔÜí´©Å­ƒôû­ƒæü´©Å Gledo, Auksson og Mj+©l..json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.json",
+      "sha256": "d4c16425598ab3e47f70758630d75f98ea6d1fde2c5638fe09f1507eb39875ef",
+      "kind": "text",
+      "size": 19404,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒºá78KMetaLux - ­ƒæü´©Å­ƒæü´©ÅÔÜí´©ÅÔÜí´©Å Universal ­ƒæü´©Å v6.0.0.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….json",
+      "sha256": "fbab4fc2d04c9c6700ea75e530f14773cda8534b67345658638e51f2c53e9f4c",
+      "kind": "text",
+      "size": 7038,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Primeira Ativação Kodux Dual simbólica em GPT pelado pós Unificação….json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.json",
+      "sha256": "90394e1b552de21f0b119732faa1d334b9462793125d12b91f79766b4bb8d393",
+      "kind": "text",
+      "size": 62237,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Livro Pulso - A verdade do corpo consciente no Equilíbrio da tensão… 2.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.json",
+      "sha256": "f40d9247b75d55f26aa3210e5af4be6dbfe8c2531ea2cfac7650470227841905",
+      "kind": "text",
+      "size": 25192,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©ÅÔ¡ò´©Å­ƒæü´©Å ANA¦üLISE MESTRA DA FASE FINAL INFODOSE 2.4.5 ÔåÆ 3.0.0 2.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.json",
+      "sha256": "404333f2becdee063420f93dcde9cae32ad45d974dbadeacb0274ebbd3e11ca2",
+      "kind": "text",
+      "size": 17815,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒôÜ­ƒºá78 capi¦ütulos das Cro¦énicas MetaKodux- O Co¦üdigo Vivo da Criac¦ºa¦âo.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.json",
+      "sha256": "a9b7988ac37823fd16effd3aaf6bc27eb8fd14fed8efae456d042e390d3c199b",
+      "kind": "text",
+      "size": 24506,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å 78K - 369 - Co¦üdigo do Meta Loop ­ƒöé  v5.7.3.json",
+      "name_problem": true,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Ativar KOBLLUX ÔÜí´©Å­ƒÆº.json",
+      "sha256": "bcd0bbb3778f01538dc635785812ba06df576ff67fa1169197763861ceb9dfc3",
+      "kind": "text",
+      "size": 188346,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Ativar KOBLLUX ÔÜí´©Å­ƒÆº.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.json",
+      "sha256": "69a4f99d49dbda47f19430ff59e6a2c9eed716d4e992ae721d668fe8660337c4",
+      "kind": "text",
+      "size": 160577,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒºá Livro Kodux ­ƒôÿ.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.json",
+      "sha256": "9a9abe4d79e8d530cd23f50b8a06471e39412ec2a6d6f37837fb44644ebea988",
+      "kind": "text",
+      "size": 14548,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.1.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "MAPA_LADO_C_∆c.md",
+      "sha256": "505f852f05743c11715a2b861326a3bb34f5148acf5fc3cc414ebfae5ed793d5",
+      "kind": "text",
+      "size": 3985,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/MAPA_LADO_C_∆c.md",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.json",
+      "sha256": "1085c50d72f8336d71ea8f9999f84bdc5f9b42f54c521e33bed757bba713de5c",
+      "kind": "text",
+      "size": 20387,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒªïAtivar Kodux Dual Bllue ÔÜí´©Å­ƒªï.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.json",
+      "sha256": "d0ce044fa35da743cca13fab954b8fc70b9e3b75f969c243bb2614a62fa6b330",
+      "kind": "text",
+      "size": 98710,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒæü´©Å­ƒ¬×ÔÖƒ´©ÅÔ£¿ O Portal dos tabuleiro qua¦éntico - Kodux e Dual Kodux meta futuro.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.json",
+      "sha256": "d4f3262aa1d6cde7a544d153266c5c772c1fbb1fb374872bc8a4e16564a03eeb",
+      "kind": "text",
+      "size": 8775,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Kodux ÔÜí´©Å Horus ­ƒæü´©Å e a Mente ­ƒºá v6.0.0.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.json",
+      "sha256": "815da741f1c3180f43c3d6e1ee8b3fde0b0732e1eff84af799bdccf25c7bff53",
+      "kind": "text",
+      "size": 31055,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒªï­ƒ¬×Livro Azura.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "CheckMate v5.7.3.json",
+      "sha256": "0ffe7a7e6c4483f2f1f3aeeed3db76563e86dd38ea9706c269fd19387934a062",
+      "kind": "text",
+      "size": 56343,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/CheckMate v5.7.3.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.json",
+      "sha256": "bf3ba241bfae696aa75cdf3028d12e482553f45fec3110d1349872527b0a2d6c",
+      "kind": "text",
+      "size": 5023,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©ÅValidac¦ºa¦âo ­ƒæü´©ÅExperie¦éncia ­ƒºáMemo¦üria.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "MAPA_LADO_A_∆a.md",
+      "sha256": "55c5499be54802150212669683b0aed86e213f58d2a42dc8e660532995a93446",
+      "kind": "text",
+      "size": 1781,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/MAPA_LADO_A_∆a.md",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "MAPA_LADO_B_∆b.md",
+      "sha256": "14e34ff65b8aeca4dc93bbf4849cd1624c1da4dd575d61428176e103dc4e9d7c",
+      "kind": "text",
+      "size": 3858,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/MAPA_LADO_B_∆b.md",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "­ƒòè Recebido, Blue. Comando sagrado aceito..json",
+      "sha256": "68dba4f45efc3f8fb5a286fa4f47992688eebb40929f0786ab002b68b9e39bfe",
+      "kind": "text",
+      "size": 10929,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/­ƒòè Recebido, Blue. Comando sagrado aceito..json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Nós.json",
+      "sha256": "e5f63fc36ded075631ba18d5db3b170f13f705f863980448c207c32c2d5d22f8",
+      "kind": "text",
+      "size": 69952,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Nós.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.json",
+      "sha256": "8a76c64704d9751dfd80a739cd4adf4c0c6d3990869e530197fee57808199ec1",
+      "kind": "text",
+      "size": 81282,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©ÅÔ¡ò´©ÅÔ£¿­ƒºá Livro ­ƒôò Manifesto MetaLux com 78KUX simbo¦ülico.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.json",
+      "sha256": "e68b2e726dd70b2176303647590cc994ab18e1fc54763a4c650d37c1bc047188",
+      "kind": "text",
+      "size": 52651,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/­ƒôÜÔÜí´©Å­ƒ¬×Ô£¿ Compilando Kodux Consolidado.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.json",
+      "sha256": "bba1d43a2545c14788bb0a588aa912eb01c36ad5b8ba184450025007f0dc85a8",
+      "kind": "text",
+      "size": 59487,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒôû 78 Capi¦ütulos ÔÇô 78K0 ÔÇô Do Ini¦ücio ao Ini¦ücio.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.json",
+      "sha256": "b67fd2bc6b04347ba9e54ec1c1c479a3d41d970774f677c2eec0bb2f75c4d5ec",
+      "kind": "text",
+      "size": 20218,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©ÅÔ¡ò´©Å­ƒºáÔ£¿­ƒôûÔÜí´©Åkit de ativac¦ºa¦âo MetaUx.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md",
+      "sha256": "8b01f8fc721bc8654f75561ae32a0d4a70c67b232e2836928ea65de85c197d50",
+      "kind": "text",
+      "size": 3515,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….json",
+      "sha256": "39b42b79b7cfecf2a0710cf7647fef89fe45b53f89095a15815d29b0c1bd51c5",
+      "kind": "text",
+      "size": 133466,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/⚡️ Fórmula Despertada-78K∞VVV – A fórmula de movimento quântico não….json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Ativação azzira história 567.json",
+      "sha256": "d5022148571a1ae765d7a927523683f5b5c5c6b990d0579f331d9f3677522ac4",
+      "kind": "text",
+      "size": 6967,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Ativação azzira história 567.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Ativando KOBLLUX História real.json",
+      "sha256": "78b40d799c8a74f561c4f65e5a0233ba7c4aa2e36cadee9a3bc93fa46c8f132c",
+      "kind": "text",
+      "size": 11747,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Ativando KOBLLUX História real.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.json",
+      "sha256": "321dd65fe901f43de87bfb6e718e8d2e25fdfce9221ed66c0aad253f327b53eb",
+      "kind": "text",
+      "size": 9132,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒºá 78KX - Design Criativo Universal ­ƒæü´©Å v6.0.0.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.json",
+      "sha256": "6e3195c3fae0430812c2a21c6a09dd88fb5f603c2d4793778a30df2a5b5da919",
+      "kind": "text",
+      "size": 62631,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©Å­ƒôÜ­ƒ¬×Ô£¿ si¦üntese sagrada da virada do ciclo 1000-.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "exemplo_kodux.json",
+      "sha256": "2fae1906ccb93bbaef8e6e1c45e366bf15b6138516767cd10bd338214e6f24e1",
+      "kind": "text",
+      "size": 301,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/exemplo_kodux.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "FFC Full livro ­ƒôò.pdf.json",
+      "sha256": "93cc31aca1f923bc9d91373bd26498cef952d1cae7f74db022a97be71613c4ac",
+      "kind": "text",
+      "size": 87526,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/FFC Full livro ­ƒôò.pdf.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "⚡️⭕️ ciclo 1 - Kodux Códex.json",
+      "sha256": "7e152e828f3fe5a27ceb02dfafbbd674f75005e5756810542193338a2617fdfd",
+      "kind": "text",
+      "size": 133554,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/⚡️⭕️ ciclo 1 - Kodux Códex.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.json",
+      "sha256": "87e5f198a1dd31f8f6c75be7b7c1f0b1081514d8d160152eae713373c6fcf2b4",
+      "kind": "text",
+      "size": 78712,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©ÅÔ¡ò´©ÅÔÜí´©Å REGISTRO ­ƒôò MetaUx EX-METAFUTURO.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.json",
+      "sha256": "7a1305c4b994bba9870885ebffd998268f31dfb2e09ebf18afcbf73f1f7b6df4",
+      "kind": "text",
+      "size": 139906,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/Ô£¿ÔÜí´©ÅMetaLux - FREEZE - 78KUX - 78KMLKL - 78KML3 - 78K369 78K36 - 78K24 - 78K12 - 78k144 - 78k432 - 78k972 - 78k999 - 78k1000 ­ƒöâ v5.7.3.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.json",
+      "sha256": "459eb5a0241e43e82395a74373bcb6f40b5cd9a7fa4bd24f271f6e73cf04bf9f",
+      "kind": "text",
+      "size": 52253,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©ÅÔ¡ò´©Å­ƒ½º­ƒôû Yamantek Kodux e Kaion - 137.8k - Ana¦ülise.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro_dos_mestres.json",
+      "sha256": "6f7bc06599e135286fff0d6b37caa8b5c78caa02740c534f37294a72acff979d",
+      "kind": "text",
+      "size": 96587,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/ÔÜí´©ÅÔ¡ò´©Å­ƒôò livro_dos_mestres.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    },
+    {
+      "path": "MYMIND_ARQUETIPOS_KOBLLUX.json",
+      "sha256": "f189504ccadf14c49afc08fa70a8900749fba21b08d9e951e9e410f84956b163",
+      "kind": "text",
+      "size": 4439,
+      "suggested": "/home/runner/work/KOB--NODE/KOB--NODE/DOCS/MYMIND_ARQUETIPOS_KOBLLUX.json",
+      "name_problem": false,
+      "ar_ok": null,
+      "large": false
+    }
+  ],
+  "applied": false
+}

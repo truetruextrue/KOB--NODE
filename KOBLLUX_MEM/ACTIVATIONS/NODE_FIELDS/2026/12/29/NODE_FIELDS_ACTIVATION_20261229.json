@@ -1,0 +1,79 @@
+{
+  "schema": "kobllux.node_fields.activation.v1",
+  "title": "KOBΦ-NODE.FIELDS — registro de integração",
+  "date": "2026-12-29",
+  "status": {
+    "github_source_verified": true,
+    "github_activation_recorded": false,
+    "termux_runtime": "PENDING_DEVICE_CONFIRMATION",
+    "google_drive": "BLOCKED_CONNECTOR_DISABLED_BY_ADMIN"
+  },
+  "repository": {
+    "full_name": "truetruextrue/KOB--NODE",
+    "branch": "kobllux-refract-mymind",
+    "append_only": true
+  },
+  "source_files": [
+    {
+      "path": "package.json",
+      "blob_sha": "ec07678626ece9939ffee25945c104b38c55131d"
+    },
+    {
+      "path": "scripts/termux-node-fields-0x00.sh",
+      "blob_sha": "be55c51b3a426b34c150672637c3d169aa1ea91a"
+    },
+    {
+      "path": "src/node-fields-server.js",
+      "blob_sha": "13c305cbf7a5ad8615fa6fff04553a113da4e37c"
+    }
+  ],
+  "runtime": {
+    "host": "127.0.0.1",
+    "port": 3697,
+    "root": "/storage/emulated/0/JESUS_VERBO/KOBΦ-NODE",
+    "health": "GET /health"
+  },
+  "correction": {
+    "reason": "The bootstrap defaults to $HOME/KOB--NODE.",
+    "method": "Set KOBLLUX_ROOT to the existing Android project root before running the bootstrap.",
+    "command": "ROOT=\"/storage/emulated/0/JESUS_VERBO/KOBΦ-NODE\"; cd \"$ROOT\" && export KOBLLUX_ROOT=\"$ROOT\" && bash scripts/termux-node-fields-0x00.sh"
+  },
+  "endpoints": [
+    "/health",
+    "/fields",
+    "/context",
+    "/commands",
+    "/logs",
+    "/cadial",
+    "/core",
+    "/patch-phi",
+    "/pulse",
+    "/phi",
+    "/ui"
+  ],
+  "verification": {
+    "health_expected": {
+      "status": "CRISTALIZADO",
+      "node": "KOBΦ-NODE.FIELDS"
+    },
+    "evidence_required": "Actual response captured from the user's Termux device.",
+    "no_claim_without_evidence": true
+  },
+  "governance": {
+    "pipeline": [
+      "0x03_DETECTAR",
+      "CORRELACIONAR",
+      "0x06_INTEGRAR",
+      "CORRELACIONAR",
+      "0x09_EXPANDIR",
+      "CORRELACIONAR",
+      "0x07_SELAR"
+    ],
+    "policy": "APPEND ONLY; do not overwrite source files; generated runtime state stays local and is not committed by default."
+  },
+  "drive_replication": {
+    "requested": true,
+    "completed": false,
+    "reason": "Google Drive connector is currently DISABLED_BY_ADMIN and NOT_AVAILABLE in this ChatGPT environment."
+  }
+}

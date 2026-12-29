@@ -1,0 +1,45 @@
+name: "KOBLLUX · APPEND ONLY Δ7"
+
+on:
+  push:
+    branches: ["kobllux-refract-mymind"]
+    paths:
+      - ".github/workflows/kobllux-append-only-v3.yml"
+      - "scripts/kobllux_activate_append_only_v3.py"
+      - "policy/APPEND_ONLY_KOBLLUX_∆7.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  append_only:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: kobllux-refract-mymind
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: "Δ7 · conectar e expandir"
+        run: |
+          python scripts/kobllux_activate_append_only_v3.py \
+            --root . \
+            --pack-dir workflow/jsons \
+            --link \
+            --cycle "append-only-canonical"
+
+      - name: "AION · persistir somente novos nós"
+        run: |
+          git config user.name "KOBLLUX AION"
+          git config user.email "actions@users.noreply.github.com"
+          git add workflow/jsons/manifests 03_CASA/INDEX_PACKS.d 03_CASA/09_SELAR APP
+          if git diff --cached --quiet; then
+            echo "Nenhum novo nó."
+            exit 0
+          fi
+          git commit -m "[Δ7][APPEND-ONLY] conecta e expande sem alterar históricos"
+          git push origin HEAD:kobllux-refract-mymind

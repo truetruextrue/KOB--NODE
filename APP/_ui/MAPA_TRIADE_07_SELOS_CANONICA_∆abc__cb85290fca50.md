@@ -1,0 +1,1 @@
+../../workflow/jsons/MAPA_TRIADE_07_SELOS_CANONICA_∆abc.md

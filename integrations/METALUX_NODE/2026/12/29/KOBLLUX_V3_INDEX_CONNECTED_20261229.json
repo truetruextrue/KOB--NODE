@@ -1,0 +1,37 @@
+{
+  "schema": "kobllux.index.connected-ingest.v2",
+  "created_at": "2026-12-29",
+  "source": {
+    "filename": "kobllux_v3_1798514510969.html",
+    "bytes": 177194,
+    "md5": "29232a7493df9b3145ba3d9bfb5c16ca",
+    "sha256": "fe4cb09f865bd8d239aa7378b14a98d4c688e1e4f1f681a0aa54d78927c5a8ca",
+    "title": "Fusion Core // MONOLITH v1"
+  },
+  "repository": {
+    "full_name": "truetruextrue/KOB--NODE",
+    "branch": "kobllux-refract-mymind",
+    "source_path": "public/kobllux_v3_1798514510969.html",
+    "connected_path": "public/kobllux_v3_1798514510969_METALUX_NODE.html",
+    "bridge_path": "integrations/METALUX_NODE/2026/12/29/kobllux-node-metlux-bridge.v1.js"
+  },
+  "integration": {
+    "local_endpoint": "http://127.0.0.1:3697",
+    "health": "/health",
+    "memory_endpoint": "/phi",
+    "browser_storage_keys": [
+      "KOBLLUX_META_LUX_NODE_MEMORY_V1",
+      "KOBLLUX_META_LUX_NODE_QUEUE_V1"
+    ],
+    "trigger": "submit do formulário #composer; envia texto ao bridge.submit()"
+  },
+  "status": {
+    "source_uploaded": true,
+    "connected_derivative_created": true,
+    "bridge_module_present": true,
+    "node_runtime_verified": false,
+    "cors_verified": false,
+    "external_memory_configured": false
+  },
+  "preservation": "APPEND_ONLY; arquivo-fonte do usuário não é sobrescrito; variante conectada publicada em caminho separado."
+}

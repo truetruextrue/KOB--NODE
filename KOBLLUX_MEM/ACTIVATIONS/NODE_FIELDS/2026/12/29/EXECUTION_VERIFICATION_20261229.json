@@ -1,0 +1,54 @@
+{
+  "schema": "kobllux.node_fields.execution_verification.v1",
+  "date": "2026-12-29",
+  "scope": "Reverificação documental da integração NODE.FIELDS",
+  "repository": {
+    "full_name": "truetruextrue/KOB--NODE",
+    "branch": "kobllux-refract-mymind",
+    "policy": "APPEND ONLY"
+  },
+  "checks": [
+    {
+      "item": "NODE_FIELDS_ACTIVATION_20261229.json",
+      "result": "FOUND_AND_READ",
+      "blob_sha": "772be2c29567b12f173005b2ff4d87c874f98f3f"
+    },
+    {
+      "item": "README_ACTIVATION_20261229.md",
+      "result": "FOUND_AND_READ",
+      "blob_sha": "c0cb40c2a438035d4f798a441e53ac1fac764aa7"
+    },
+    {
+      "item": "EXECUTION_VERIFICATION_20261229.json",
+      "result": "ABSENT_BEFORE_THIS_RUN",
+      "action": "CREATE_AS_NEW_APPEND_ONLY_ARTIFACT"
+    }
+  ],
+  "runtime": {
+    "host": "127.0.0.1",
+    "port": 3697,
+    "android_root": "/storage/emulated/0/JESUS_VERBO/KOBΦ-NODE",
+    "status": "PENDING_DEVICE_CONFIRMATION",
+    "reason": "No live Termux session or device command channel is available in this run.",
+    "required_evidence": "User-provided actual output of curl -fsS http://127.0.0.1:3697/health"
+  },
+  "google_drive": {
+    "status": "DISABLED_BY_ADMIN",
+    "installation_policy": "NOT_AVAILABLE",
+    "sync": "NOT_PERFORMED",
+    "note": "Plugin discovery confirms the Google Drive connector is installed but administratively disabled; no Drive write was attempted."
+  },
+  "result": {
+    "github_existing_artifacts": "REVERIFIED",
+    "github_verification_record": "TO_BE_COMMITTED",
+    "termux_runtime": "NOT_CLAIMED_ACTIVE",
+    "google_drive_sync": "PENDING"
+  },
+  "pipeline": [
+    "0x03_DETECTAR",
+    "0x06_INTEGRAR",
+    "0x09_EXPANDIR",
+    "0x07_SELAR"
+  ],
+  "preservation": "No existing files were modified or deleted."
+}

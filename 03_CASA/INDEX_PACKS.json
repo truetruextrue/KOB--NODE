@@ -1,0 +1,11 @@
+[
+  {
+    "manifest": "workflow/jsons/manifest.json",
+    "selo": "03_CASA/09_SELAR/SELO_1796362633.json",
+    "sha256_pack": "36557bbf10b9a196ca414c2761b0582a63c29feb9e962716cf15b4a516b0e349",
+    "ts": {
+      "iso": "2026-12-04T05:37:13Z",
+      "epoch": 1796362633
+    }
+  }
+]

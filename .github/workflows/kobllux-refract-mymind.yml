@@ -1,0 +1,62 @@
+name: "KOBLLUX · REFRACT Δ7 · MyMind"
+
+on:
+  push:
+    branches: ["kobllux-refract-mymind"]
+    paths:
+      - "scripts/kobllux_refract.py"
+      - "scripts/kobllux_activate.py"
+      - "workflow/jsons/**"
+      - ".github/workflows/kobllux-refract-mymind.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pillow opcional
+        run: python -m pip install pillow
+
+      - name: "0x03 · DETECTAR · REFRACT dry-run"
+        run: |
+          python scripts/kobllux_refract.py \
+            --root . \
+            --pack workflow/jsons \
+            --out refract_report.json
+
+      - name: "HÓRUS · resumo verificável"
+        run: |
+          python - <<'PY'
+          import json
+          r=json.load(open("refract_report.json",encoding="utf-8"))
+          print("schema:",r["schema"])
+          print("root_count:",r["root_count"])
+          print("pack_count:",r["pack_count"])
+          print("duplicates:",len(r["duplicates"]))
+          print("proposals:",len(r["proposals"]))
+          print("applied:",r["applied"])
+          bad=sum(1 for x in r["proposals"] if x.get("name_problem"))
+          large=sum(1 for x in r["proposals"] if x.get("large"))
+          ar_bad=sum(1 for x in r["proposals"] if x.get("ar_ok") is False)
+          print("name_problem:",bad)
+          print("large:",large)
+          print("image_ar_bad:",ar_bad)
+          PY
+
+      - name: "Δ7 · publicar relatório"
+        uses: actions/upload-artifact@v4
+        with:
+          name: kobllux-refract-report
+          path: refract_report.json
+          if-no-files-found: error

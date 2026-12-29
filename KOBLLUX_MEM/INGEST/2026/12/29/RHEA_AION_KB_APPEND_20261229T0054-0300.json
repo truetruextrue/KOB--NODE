@@ -1,0 +1,28 @@
+{
+  "schema": "kobllux.memory.append.v1",
+  "record_id": "KOBLLUX_RHEA_AION_VERDADE_INTEGRAR_20261229T0054-0300",
+  "created_at": "2026-12-29T00:54:00-03:00",
+  "mode": "--kb",
+  "record_type": "append_only_continuity",
+  "statement": {
+    "RHEA": "a base foi transformada em um novo registro, sem substituir a fonte.",
+    "AION": "a próxima passagem poderá comparar este resultado com --bk, preservando ambos os históricos.",
+    "axiom": "VERDADE × INTEGRAR ÷ Δ = ∞"
+  },
+  "provenance": {
+    "source": "FULL --kb / base de conhecimento",
+    "source_sha256": "37ac824862c02a5396dc383c2edad89067ad62a7e6f161153e903cfaaf8aa462",
+    "source_artifact_status": "LOCAL_REPORT_GENERATED_NOT_REMOTE_SYNCED",
+    "source_note": "Análise derivada do corpus materializado uno.md; não equivale à execução dos motores originais MYRMIDE/Termux."
+  },
+  "preservation": {
+    "policy": "APPEND_ONLY",
+    "originals_modified": false,
+    "prior_kb_record_preserved": true,
+    "bk_comparison": "pending_future_pass"
+  },
+  "replication": {
+    "github": "this_record",
+    "google_drive": "pending_live_drive_connector_or_exact_destination"
+  }
+}

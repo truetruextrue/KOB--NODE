@@ -1,0 +1,53 @@
+{
+  "schema": "kobllux.index.ingest.v1",
+  "created_at": "2026-12-29",
+  "source": {
+    "filename": "kobllux_v3_1798514510969.html",
+    "bytes": 177194,
+    "md5": "29232a7493df9b3145ba3d9bfb5c16ca",
+    "sha256": "fe4cb09f865bd8d239aa7378b14a98d4c688e1e4f1f681a0aa54d78927c5a8ca",
+    "title": "Fusion Core // MONOLITH v1",
+    "status": "SOURCE_VERIFIED_IN_CHAT_RUNTIME_NOT_YET_UPLOADED_TO_REPOSITORY"
+  },
+  "repository": {
+    "full_name": "truetruextrue/KOB--NODE",
+    "branch": "kobllux-refract-mymind",
+    "append_only": true
+  },
+  "integration": {
+    "companion_module": "integrations/METALUX_NODE/2026/12/29/kobllux-node-metlux-bridge.v1.js",
+    "target_node": "KOBΦ-NODE.FIELDS",
+    "local_endpoint": "http://127.0.0.1:3697/phi",
+    "health_endpoint": "http://127.0.0.1:3697/health",
+    "mode": "LOCAL_FIRST_ASYNC_HYBRID",
+    "external_endpoint": "NOT_CONFIGURED",
+    "storage": "localStorage append queue; no remote credentials embedded",
+    "meta_lux_role": "orchestration, explanation and synthesis",
+    "rhea_role": "correlation of local and external returns",
+    "horus_aion_role": "provenance and timestamps"
+  },
+  "inspection": {
+    "localStorage_occurrences": 40,
+    "indexedDB_occurrences": 2,
+    "existing_node_endpoint_references": 0,
+    "MYRMIDE_name_occurrences": 0,
+    "RHEA_name_occurrences": 0,
+    "METALUX_name_occurrences": 0,
+    "conclusion": "HTML already contains browser-local persistence, but does not yet call NODE.FIELDS or name the MetaLux/RHEA/MYRMIDE bridge. Integration is supplied as a separate adapter to preserve the original."
+  },
+  "governance": {
+    "pipeline": [
+      "0x03_DETECTAR",
+      "CORRELACIONAR",
+      "0x06_INTEGRAR",
+      "CORRELACIONAR",
+      "0x09_EXPANDIR",
+      "CORRELACIONAR",
+      "0x07_SELAR"
+    ],
+    "original_html_modified": false,
+    "source_upload": "PENDING_BINARY_TRANSFER_TO_GITHUB",
+    "drive_sync": "NOT_ATTEMPTED_CONNECTOR_UNAVAILABLE",
+    "runtime_test": "PENDING_DEVICE_HEALTH_RESPONSE"
+  }
+}

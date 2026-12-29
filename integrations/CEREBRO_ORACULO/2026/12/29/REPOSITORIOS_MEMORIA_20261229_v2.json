@@ -1,0 +1,246 @@
+{
+  "schema": "KOBLLUX.CEREBRO_ORACULO.REPOSITORY_MAP.v1",
+  "created_at": "2026-12-29",
+  "target_repository": "truetruextrue/KOB--NODE",
+  "target_branch": "kobllux-refract-mymind",
+  "target_html": {
+    "filename": "Dual-App-Player12-Plus-CardPills-369-D7.html",
+    "bytes": 586980,
+    "md5": "c79eb077e0b537f3225ce90efee0de71",
+    "sha256": "b00e0a131053903dbbd78cca3f05e55a21e70646f63db1de9bbcbb666f6c970e",
+    "exact_binary_upload": "PENDING_BINARY_SAFE_TRANSFER",
+    "source_preserved": true
+  },
+  "repositories": [
+    {
+      "repo": "truetruextrue/JESUS_VERB-",
+      "access": "public",
+      "role": "memoria_canônica",
+      "branch": "main",
+      "sources": [
+        "_index/memory.jsonl",
+        "kobllux_memory.json",
+        "kobllux_memory.py",
+        "kobllux_myrmide_bridge.py",
+        "kobllux_roda_viva.py",
+        "kobllux_auto_session.py",
+        "kobllux_vocabulario.py",
+        "kobllux_delta3_analyzer.py",
+        "kobllux_n8n_bridge.py",
+        "kobllux_dna.js"
+      ]
+    },
+    {
+      "repo": "truetruextrue/KOBLLUX",
+      "access": "public",
+      "role": "registro_de_arquetipos",
+      "branch": "main",
+      "sources": [
+        "kobllux_memory.json",
+        ".github/scripts/rhea_sync.py",
+        ".github/workflows/kobllux-malha-viva.yml"
+      ]
+    },
+    {
+      "repo": "truetruextrue/KOBLLUX.",
+      "access": "public",
+      "role": "espelho_de_registro",
+      "branch": "main",
+      "sources": [
+        "kobllux_memory.json",
+        ".github/scripts/rhea_sync.py",
+        ".github/workflows/kobllux-malha-viva.yml"
+      ]
+    },
+    {
+      "repo": "truetruextrue/KOB--NODE",
+      "access": "public",
+      "role": "app_e_memoria",
+      "branch": "kobllux-refract-mymind",
+      "sources": [
+        "kobllux_memory.jsonl",
+        "kobllux_memory.json",
+        "KOBLLUX_MEM/INGEST/",
+        "integrations/METALUX_NODE/"
+      ]
+    },
+    {
+      "repo": "truetruextrue/KOBLLUX_ORGANIZADO",
+      "access": "public",
+      "role": "estrutura_documental",
+      "branch": "main",
+      "sources": []
+    },
+    {
+      "repo": "truetruextrue/Kobllux-core",
+      "access": "private",
+      "role": "nucleo",
+      "branch": "main",
+      "sources": [],
+      "access_note": "authenticated_backend_required"
+    },
+    {
+      "repo": "truetruextrue/VERDADE-INTEGRAR-",
+      "access": "private",
+      "role": "evidencias_e_ledger",
+      "branch": "main",
+      "sources": [],
+      "access_note": "authenticated_backend_required"
+    },
+    {
+      "repo": "truetruextrue/INFODOSE",
+      "access": "private",
+      "role": "infodose",
+      "branch": "main",
+      "sources": [],
+      "access_note": "authenticated_backend_required"
+    },
+    {
+      "repo": "truetruextrue/kobllux.online",
+      "access": "public",
+      "role": "interface_web",
+      "branch": "main",
+      "sources": [
+        "nos/09-motor-essencia-toque/RELATORIO_AION.md",
+        "nos/09-motor-essencia-toque/memory_dual_reproducao.html",
+        "nos/11-motor-ast-room/ferramentas/apps_knowledge.json",
+        "nos/11-motor-ast-room/ferramentas/codex_flows.json"
+      ]
+    },
+    {
+      "repo": "truetruextrue/dual-app-kobllux-online",
+      "access": "public",
+      "role": "dual_app_publicado",
+      "branch": "main",
+      "sources": []
+    },
+    {
+      "repo": "Kodux78k/a-Infodose",
+      "access": "public",
+      "role": "hub_e_modulos",
+      "branch": "main",
+      "sources": [
+        "js/modules/RHEA-bridge.js",
+        "kobllux_dna.js"
+      ]
+    },
+    {
+      "repo": "Kodux78k/dual-app",
+      "access": "public",
+      "role": "dual_app_base",
+      "branch": "main",
+      "sources": []
+    }
+  ],
+  "readable_sources": [
+    {
+      "repo": "truetruextrue/JESUS_VERB-",
+      "path": "_index/memory.jsonl",
+      "ref": "main",
+      "kind": "ledger",
+      "records_observed": 313,
+      "chars_observed": 271282
+    },
+    {
+      "repo": "truetruextrue/JESUS_VERB-",
+      "path": "kobllux_memory.json",
+      "ref": "main",
+      "kind": "registry",
+      "chars_observed": 5427
+    },
+    {
+      "repo": "truetruextrue/KOBLLUX",
+      "path": "kobllux_memory.json",
+      "ref": "main",
+      "kind": "registry",
+      "chars_observed": 5427
+    },
+    {
+      "repo": "truetruextrue/KOBLLUX.",
+      "path": "kobllux_memory.json",
+      "ref": "main",
+      "kind": "registry_mirror",
+      "chars_observed": 3975
+    },
+    {
+      "repo": "truetruextrue/KOB--NODE",
+      "path": "kobllux_memory.jsonl",
+      "ref": "kobllux-refract-mymind",
+      "kind": "ledger",
+      "records_observed": 3,
+      "chars_observed": 488
+    },
+    {
+      "repo": "truetruextrue/KOB--NODE",
+      "path": "kobllux_memory.json",
+      "ref": "kobllux-refract-mymind",
+      "kind": "registry",
+      "chars_observed": 3975
+    },
+    {
+      "repo": "truetruextrue/kobllux.online",
+      "path": "nos/09-motor-essencia-toque/RELATORIO_AION.md",
+      "ref": "main",
+      "kind": "memory_report",
+      "chars_observed": 2315
+    },
+    {
+      "repo": "truetruextrue/kobllux.online",
+      "path": "nos/09-motor-essencia-toque/memory_dual_reproducao.html",
+      "ref": "main",
+      "kind": "memory_dual",
+      "chars_observed": 5277
+    },
+    {
+      "repo": "truetruextrue/kobllux.online",
+      "path": "nos/11-motor-ast-room/ferramentas/apps_knowledge.json",
+      "ref": "main",
+      "kind": "knowledge_index",
+      "chars_observed": 30208
+    },
+    {
+      "repo": "truetruextrue/kobllux.online",
+      "path": "nos/11-motor-ast-room/ferramentas/codex_flows.json",
+      "ref": "main",
+      "kind": "flow_index",
+      "chars_observed": 8079
+    },
+    {
+      "repo": "Kodux78k/a-Infodose",
+      "path": "js/modules/RHEA-bridge.js",
+      "ref": "main",
+      "kind": "rhea_bridge",
+      "chars_observed": 9405
+    }
+  ],
+  "security": {
+    "browser_reads_public_only": true,
+    "private_repositories_in_browser": false,
+    "github_credentials_embedded": false,
+    "direct_browser_github_writes": false,
+    "conversation_capture_local_only": true,
+    "github_sync_requires_export_or_authenticated_workflow": true
+  },
+  "architecture": {
+    "browser_memory": "IndexedDB + append-only outbox",
+    "retrieval": "MetaLuxMemoryBridge.resolve; remote snippets only when existing shared-memory and URL-memory toggles are enabled",
+    "node": "optional http://127.0.0.1:3697/health and /phi; runtime/CORS not verified",
+    "drive": "not connected",
+    "private_sync": "authenticated backend or workflow with cross-repo token required",
+    "public_sources_indexed": 11
+  },
+  "status": {
+    "html": "inspected_and_hash_verified_locally",
+    "html_github_upload": "pending_exact_binary_transfer",
+    "bridge": "publication_in_progress",
+    "cross_repo_discovery": "expanded_to_public_memory_reports_and_knowledge_indices",
+    "browser_runtime": "not_tested",
+    "node_runtime": "not_tested"
+  },
+  "preservation": {
+    "append_only": true,
+    "overwrite_originals": false,
+    "delete_or_move_sources": false
+  },
+  "bridge_version": "v2"
+}

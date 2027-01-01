@@ -31,3 +31,29 @@
 ## Publicação
 
 Resultado registrado em acréscimo append-only abaixo, após o push e o read-back ao vivo.
+
+## Acréscimo 2027-01-01 19:30 -03 — resultado da publicação
+
+- **P2-1 FECHADO no vivo:** commit `4797770ae31f4f713675568f679244adbe61bd15` em `truetruextrue/KOB--NODE` main — `KODUX/package.json` corrigido, `KODUX/src/node-fields-server.test.js` criado, este registro e os backups originais em `registros/2027-01-01-fecho-p2-pr6/`.
+- **P2-2 BLOQUEADO por permissão:** push de `.github/workflows/kobllux-pulse.yml` voltou **403 Resource not accessible by integration** (sem workflows write, mesmo bloqueio provado em 2026-12-15). Nada contornado, nenhum workflow disparado. O arquivo corrigido completo está ao lado deste registro como `kobllux-pulse_CORRIGIDO.yml` (SHA-256 `91e63e1c70d01eb63e55ea65aee849ed35fd8d4a23aa95f5296973769ecc64ea`) para a mão de Nephesh colar sobre `.github/workflows/kobllux-pulse.yml`. Cola exata do bloco, se preferir editar só a etapa:
+
+```yaml
+      - name: "[LUMINE] validate JSON"
+        run: |
+          fail=0
+          for f in KODUX/package.json state/VERBUM_CODEX_KBLX_KxaT_INTEGRATION.json; do
+            if [ -f "$f" ]; then
+              if python3 -m json.tool "$f" > /dev/null; then
+                echo "[LUMINE] OK: $f"
+              else
+                echo "[LUMINE] FAIL: $f"
+                fail=1
+              fi
+            else
+              echo "[LUMINE] não encontrado: $f (skip)"
+            fi
+          done
+          exit $fail
+```
+
+- Cópia completa no privado `truetruextrue/VERDADE-INTEGRAR-` append-only, registrada no relatório do Aion local.
